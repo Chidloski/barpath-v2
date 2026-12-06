@@ -1,0 +1,1031 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		227D5D3830166BA300BC9581 /* BarpathLoggerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D3730166BA300BC9581 /* BarpathLoggerApp.swift */; };
+		227D5D3C30166BA500BC9581 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 227D5D3B30166BA500BC9581 /* Assets.xcassets */; };
+		227D5D3F30166BA500BC9581 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 227D5D3E30166BA500BC9581 /* Preview Assets.xcassets */; };
+		227D5D4930166BA500BC9581 /* BarpathLoggerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D4830166BA500BC9581 /* BarpathLoggerTests.swift */; };
+		227D5D5330166BA500BC9581 /* BarpathLoggerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D5230166BA500BC9581 /* BarpathLoggerUITests.swift */; };
+		227D5D5530166BA500BC9581 /* BarpathLoggerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D5430166BA500BC9581 /* BarpathLoggerUITestsLaunchTests.swift */; };
+		227D5D6830166D0900BC9581 /* BarpathLogger_Watch_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D6730166D0900BC9581 /* BarpathLogger_Watch_AppApp.swift */; };
+		227D5D6A30166D0900BC9581 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D6930166D0900BC9581 /* ContentView.swift */; };
+		227D5D6C30166D0C00BC9581 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 227D5D6B30166D0C00BC9581 /* Assets.xcassets */; };
+		227D5D6F30166D0C00BC9581 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 227D5D6E30166D0C00BC9581 /* Preview Assets.xcassets */; };
+		227D5D7930166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D7830166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppTests.swift */; };
+		227D5D8330166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D8230166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITests.swift */; };
+		227D5D8530166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D8430166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift */; };
+		227D5D8830166D0C00BC9581 /* BarpathLogger.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 227D5D6530166D0900BC9581 /* BarpathLogger.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		227D5D9430166EDF00BC9581 /* MotionRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D9330166EDE00BC9581 /* MotionRecorder.swift */; };
+		227D5D963016717A00BC9581 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D953016717A00BC9581 /* ContentView.swift */; };
+		227D5D98301671A900BC9581 /* PhoneConnectivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227D5D97301671A900BC9581 /* PhoneConnectivity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		227D5D4530166BA500BC9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 227D5D2C30166BA300BC9581 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 227D5D3330166BA300BC9581;
+			remoteInfo = BarpathLogger;
+		};
+		227D5D4F30166BA500BC9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 227D5D2C30166BA300BC9581 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 227D5D3330166BA300BC9581;
+			remoteInfo = BarpathLogger;
+		};
+		227D5D7530166D0C00BC9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 227D5D2C30166BA300BC9581 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 227D5D6430166D0900BC9581;
+			remoteInfo = "BarpathLogger Watch App Watch App";
+		};
+		227D5D7F30166D0C00BC9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 227D5D2C30166BA300BC9581 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 227D5D6430166D0900BC9581;
+			remoteInfo = "BarpathLogger Watch App Watch App";
+		};
+		227D5D8630166D0C00BC9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 227D5D2C30166BA300BC9581 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 227D5D6430166D0900BC9581;
+			remoteInfo = "BarpathLogger Watch App Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		227D5D8C30166D0C00BC9581 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				227D5D8830166D0C00BC9581 /* BarpathLogger.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		227D5D3430166BA300BC9581 /* BarpathLogger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarpathLogger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D3730166BA300BC9581 /* BarpathLoggerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLoggerApp.swift; sourceTree = "<group>"; };
+		227D5D3B30166BA500BC9581 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		227D5D3E30166BA500BC9581 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		227D5D4430166BA500BC9581 /* BarpathLoggerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarpathLoggerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D4830166BA500BC9581 /* BarpathLoggerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLoggerTests.swift; sourceTree = "<group>"; };
+		227D5D4E30166BA500BC9581 /* BarpathLoggerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarpathLoggerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D5230166BA500BC9581 /* BarpathLoggerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLoggerUITests.swift; sourceTree = "<group>"; };
+		227D5D5430166BA500BC9581 /* BarpathLoggerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLoggerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		227D5D6530166D0900BC9581 /* BarpathLogger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarpathLogger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D6730166D0900BC9581 /* BarpathLogger_Watch_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLogger_Watch_AppApp.swift; sourceTree = "<group>"; };
+		227D5D6930166D0900BC9581 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		227D5D6B30166D0C00BC9581 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		227D5D6E30166D0C00BC9581 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		227D5D7430166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "BarpathLogger Watch App Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D7830166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLogger_Watch_App_Watch_AppTests.swift; sourceTree = "<group>"; };
+		227D5D7E30166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "BarpathLogger Watch App Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		227D5D8230166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLogger_Watch_App_Watch_AppUITests.swift; sourceTree = "<group>"; };
+		227D5D8430166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		227D5D9330166EDE00BC9581 /* MotionRecorder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MotionRecorder.swift; sourceTree = "<group>"; };
+		227D5D953016717A00BC9581 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		227D5D97301671A900BC9581 /* PhoneConnectivity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PhoneConnectivity.swift; sourceTree = "<group>"; };
+		227D5D993016735F00BC9581 /* BarpathLogger Watch App Watch App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "BarpathLogger Watch App Watch App.entitlements"; sourceTree = "<group>"; };
+		227D5D9A3016737300BC9581 /* BarpathLogger-Watch-App-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "BarpathLogger-Watch-App-Watch-App-Info.plist"; sourceTree = SOURCE_ROOT; };
+		227D5D9B3016744E00BC9581 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		227D5D3130166BA300BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4130166BA500BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4B30166BA500BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D6230166D0900BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7130166D0C00BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7B30166D0C00BC9581 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		227D5D2B30166BA300BC9581 = {
+			isa = PBXGroup;
+			children = (
+				227D5D3630166BA300BC9581 /* BarpathLogger */,
+				227D5D4730166BA500BC9581 /* BarpathLoggerTests */,
+				227D5D5130166BA500BC9581 /* BarpathLoggerUITests */,
+				227D5D6630166D0900BC9581 /* BarpathLogger Watch App Watch App */,
+				227D5D7730166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests */,
+				227D5D8130166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests */,
+				227D5D3530166BA300BC9581 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		227D5D3530166BA300BC9581 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D3430166BA300BC9581 /* BarpathLogger.app */,
+				227D5D4430166BA500BC9581 /* BarpathLoggerTests.xctest */,
+				227D5D4E30166BA500BC9581 /* BarpathLoggerUITests.xctest */,
+				227D5D6530166D0900BC9581 /* BarpathLogger.app */,
+				227D5D7430166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests.xctest */,
+				227D5D7E30166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		227D5D3630166BA300BC9581 /* BarpathLogger */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D9B3016744E00BC9581 /* Info.plist */,
+				227D5D97301671A900BC9581 /* PhoneConnectivity.swift */,
+				227D5D953016717A00BC9581 /* ContentView.swift */,
+				227D5D3730166BA300BC9581 /* BarpathLoggerApp.swift */,
+				227D5D3B30166BA500BC9581 /* Assets.xcassets */,
+				227D5D3D30166BA500BC9581 /* Preview Content */,
+			);
+			path = BarpathLogger;
+			sourceTree = "<group>";
+		};
+		227D5D3D30166BA500BC9581 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D3E30166BA500BC9581 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		227D5D4730166BA500BC9581 /* BarpathLoggerTests */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D4830166BA500BC9581 /* BarpathLoggerTests.swift */,
+			);
+			path = BarpathLoggerTests;
+			sourceTree = "<group>";
+		};
+		227D5D5130166BA500BC9581 /* BarpathLoggerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D5230166BA500BC9581 /* BarpathLoggerUITests.swift */,
+				227D5D5430166BA500BC9581 /* BarpathLoggerUITestsLaunchTests.swift */,
+			);
+			path = BarpathLoggerUITests;
+			sourceTree = "<group>";
+		};
+		227D5D6630166D0900BC9581 /* BarpathLogger Watch App Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D9A3016737300BC9581 /* BarpathLogger-Watch-App-Watch-App-Info.plist */,
+				227D5D993016735F00BC9581 /* BarpathLogger Watch App Watch App.entitlements */,
+				227D5D9330166EDE00BC9581 /* MotionRecorder.swift */,
+				227D5D6730166D0900BC9581 /* BarpathLogger_Watch_AppApp.swift */,
+				227D5D6930166D0900BC9581 /* ContentView.swift */,
+				227D5D6B30166D0C00BC9581 /* Assets.xcassets */,
+				227D5D6D30166D0C00BC9581 /* Preview Content */,
+			);
+			path = "BarpathLogger Watch App Watch App";
+			sourceTree = "<group>";
+		};
+		227D5D6D30166D0C00BC9581 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D6E30166D0C00BC9581 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		227D5D7730166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D7830166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppTests.swift */,
+			);
+			path = "BarpathLogger Watch App Watch AppTests";
+			sourceTree = "<group>";
+		};
+		227D5D8130166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				227D5D8230166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITests.swift */,
+				227D5D8430166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift */,
+			);
+			path = "BarpathLogger Watch App Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		227D5D3330166BA300BC9581 /* BarpathLogger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D5830166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger" */;
+			buildPhases = (
+				227D5D3030166BA300BC9581 /* Sources */,
+				227D5D3130166BA300BC9581 /* Frameworks */,
+				227D5D3230166BA300BC9581 /* Resources */,
+				227D5D8C30166D0C00BC9581 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				227D5D8730166D0C00BC9581 /* PBXTargetDependency */,
+			);
+			name = BarpathLogger;
+			productName = BarpathLogger;
+			productReference = 227D5D3430166BA300BC9581 /* BarpathLogger.app */;
+			productType = "com.apple.product-type.application";
+		};
+		227D5D4330166BA500BC9581 /* BarpathLoggerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D5B30166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLoggerTests" */;
+			buildPhases = (
+				227D5D4030166BA500BC9581 /* Sources */,
+				227D5D4130166BA500BC9581 /* Frameworks */,
+				227D5D4230166BA500BC9581 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				227D5D4630166BA500BC9581 /* PBXTargetDependency */,
+			);
+			name = BarpathLoggerTests;
+			productName = BarpathLoggerTests;
+			productReference = 227D5D4430166BA500BC9581 /* BarpathLoggerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		227D5D4D30166BA500BC9581 /* BarpathLoggerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D5E30166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLoggerUITests" */;
+			buildPhases = (
+				227D5D4A30166BA500BC9581 /* Sources */,
+				227D5D4B30166BA500BC9581 /* Frameworks */,
+				227D5D4C30166BA500BC9581 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				227D5D5030166BA500BC9581 /* PBXTargetDependency */,
+			);
+			name = BarpathLoggerUITests;
+			productName = BarpathLoggerUITests;
+			productReference = 227D5D4E30166BA500BC9581 /* BarpathLoggerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		227D5D6430166D0900BC9581 /* BarpathLogger Watch App Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D8930166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch App" */;
+			buildPhases = (
+				227D5D6130166D0900BC9581 /* Sources */,
+				227D5D6230166D0900BC9581 /* Frameworks */,
+				227D5D6330166D0900BC9581 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "BarpathLogger Watch App Watch App";
+			productName = "BarpathLogger Watch App Watch App";
+			productReference = 227D5D6530166D0900BC9581 /* BarpathLogger.app */;
+			productType = "com.apple.product-type.application";
+		};
+		227D5D7330166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D8D30166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch AppTests" */;
+			buildPhases = (
+				227D5D7030166D0C00BC9581 /* Sources */,
+				227D5D7130166D0C00BC9581 /* Frameworks */,
+				227D5D7230166D0C00BC9581 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				227D5D7630166D0C00BC9581 /* PBXTargetDependency */,
+			);
+			name = "BarpathLogger Watch App Watch AppTests";
+			productName = "BarpathLogger Watch App Watch AppTests";
+			productReference = 227D5D7430166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		227D5D7D30166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 227D5D9030166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch AppUITests" */;
+			buildPhases = (
+				227D5D7A30166D0C00BC9581 /* Sources */,
+				227D5D7B30166D0C00BC9581 /* Frameworks */,
+				227D5D7C30166D0C00BC9581 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				227D5D8030166D0C00BC9581 /* PBXTargetDependency */,
+			);
+			name = "BarpathLogger Watch App Watch AppUITests";
+			productName = "BarpathLogger Watch App Watch AppUITests";
+			productReference = 227D5D7E30166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		227D5D2C30166BA300BC9581 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					227D5D3330166BA300BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					227D5D4330166BA500BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 227D5D3330166BA300BC9581;
+					};
+					227D5D4D30166BA500BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 227D5D3330166BA300BC9581;
+					};
+					227D5D6430166D0900BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					227D5D7330166D0C00BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 227D5D6430166D0900BC9581;
+					};
+					227D5D7D30166D0C00BC9581 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 227D5D6430166D0900BC9581;
+					};
+				};
+			};
+			buildConfigurationList = 227D5D2F30166BA300BC9581 /* Build configuration list for PBXProject "BarpathLogger" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 227D5D2B30166BA300BC9581;
+			productRefGroup = 227D5D3530166BA300BC9581 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				227D5D3330166BA300BC9581 /* BarpathLogger */,
+				227D5D4330166BA500BC9581 /* BarpathLoggerTests */,
+				227D5D4D30166BA500BC9581 /* BarpathLoggerUITests */,
+				227D5D6430166D0900BC9581 /* BarpathLogger Watch App Watch App */,
+				227D5D7330166D0C00BC9581 /* BarpathLogger Watch App Watch AppTests */,
+				227D5D7D30166D0C00BC9581 /* BarpathLogger Watch App Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		227D5D3230166BA300BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D3F30166BA500BC9581 /* Preview Assets.xcassets in Resources */,
+				227D5D3C30166BA500BC9581 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4230166BA500BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4C30166BA500BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D6330166D0900BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D6F30166D0C00BC9581 /* Preview Assets.xcassets in Resources */,
+				227D5D6C30166D0C00BC9581 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7230166D0C00BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7C30166D0C00BC9581 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		227D5D3030166BA300BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D98301671A900BC9581 /* PhoneConnectivity.swift in Sources */,
+				227D5D963016717A00BC9581 /* ContentView.swift in Sources */,
+				227D5D3830166BA300BC9581 /* BarpathLoggerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4030166BA500BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D4930166BA500BC9581 /* BarpathLoggerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D4A30166BA500BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D5330166BA500BC9581 /* BarpathLoggerUITests.swift in Sources */,
+				227D5D5530166BA500BC9581 /* BarpathLoggerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D6130166D0900BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D6A30166D0900BC9581 /* ContentView.swift in Sources */,
+				227D5D6830166D0900BC9581 /* BarpathLogger_Watch_AppApp.swift in Sources */,
+				227D5D9430166EDF00BC9581 /* MotionRecorder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7030166D0C00BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D7930166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		227D5D7A30166D0C00BC9581 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				227D5D8330166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITests.swift in Sources */,
+				227D5D8530166D0C00BC9581 /* BarpathLogger_Watch_App_Watch_AppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		227D5D4630166BA500BC9581 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 227D5D3330166BA300BC9581 /* BarpathLogger */;
+			targetProxy = 227D5D4530166BA500BC9581 /* PBXContainerItemProxy */;
+		};
+		227D5D5030166BA500BC9581 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 227D5D3330166BA300BC9581 /* BarpathLogger */;
+			targetProxy = 227D5D4F30166BA500BC9581 /* PBXContainerItemProxy */;
+		};
+		227D5D7630166D0C00BC9581 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 227D5D6430166D0900BC9581 /* BarpathLogger Watch App Watch App */;
+			targetProxy = 227D5D7530166D0C00BC9581 /* PBXContainerItemProxy */;
+		};
+		227D5D8030166D0C00BC9581 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 227D5D6430166D0900BC9581 /* BarpathLogger Watch App Watch App */;
+			targetProxy = 227D5D7F30166D0C00BC9581 /* PBXContainerItemProxy */;
+		};
+		227D5D8730166D0C00BC9581 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 227D5D6430166D0900BC9581 /* BarpathLogger Watch App Watch App */;
+			targetProxy = 227D5D8630166D0C00BC9581 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		227D5D5630166BA500BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		227D5D5730166BA500BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		227D5D5930166BA500BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarpathLogger/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BarpathLogger/Info.plist;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLogger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		227D5D5A30166BA500BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarpathLogger/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BarpathLogger/Info.plist;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLogger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		227D5D5C30166BA500BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLoggerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarpathLogger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarpathLogger";
+			};
+			name = Debug;
+		};
+		227D5D5D30166BA500BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLoggerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarpathLogger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarpathLogger";
+			};
+			name = Release;
+		};
+		227D5D5F30166BA500BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLoggerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BarpathLogger;
+			};
+			name = Debug;
+		};
+		227D5D6030166BA500BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLoggerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BarpathLogger;
+			};
+			name = Release;
+		};
+		227D5D8A30166D0C00BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "BarpathLogger Watch App Watch App/BarpathLogger Watch App Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarpathLogger Watch App Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BarpathLogger-Watch-App-Watch-App-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Uses a workout session to keep recording during a set.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Uses a workout session to keep recording during a set.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Records wrist motion to reconstruct your bar path.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = Chidloski.BarpathLogger;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLogger.watchkitapp;
+				PRODUCT_NAME = BarpathLogger;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Debug;
+		};
+		227D5D8B30166D0C00BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "BarpathLogger Watch App Watch App/BarpathLogger Watch App Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarpathLogger Watch App Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "BarpathLogger-Watch-App-Watch-App-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Uses a workout session to keep recording during a set.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Uses a workout session to keep recording during a set.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Records wrist motion to reconstruct your bar path.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = Chidloski.BarpathLogger;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Chidloski.BarpathLogger.watchkitapp;
+				PRODUCT_NAME = BarpathLogger;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Release;
+		};
+		227D5D8E30166D0C00BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Chidloski.BarpathLogger-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarpathLogger Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarpathLogger Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Debug;
+		};
+		227D5D8F30166D0C00BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Chidloski.BarpathLogger-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarpathLogger Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarpathLogger Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Release;
+		};
+		227D5D9130166D0C00BC9581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Chidloski.BarpathLogger-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "BarpathLogger Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Debug;
+		};
+		227D5D9230166D0C00BC9581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Chidloski.BarpathLogger-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "BarpathLogger Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		227D5D2F30166BA300BC9581 /* Build configuration list for PBXProject "BarpathLogger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D5630166BA500BC9581 /* Debug */,
+				227D5D5730166BA500BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D5830166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D5930166BA500BC9581 /* Debug */,
+				227D5D5A30166BA500BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D5B30166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLoggerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D5C30166BA500BC9581 /* Debug */,
+				227D5D5D30166BA500BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D5E30166BA500BC9581 /* Build configuration list for PBXNativeTarget "BarpathLoggerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D5F30166BA500BC9581 /* Debug */,
+				227D5D6030166BA500BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D8930166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D8A30166D0C00BC9581 /* Debug */,
+				227D5D8B30166D0C00BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D8D30166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D8E30166D0C00BC9581 /* Debug */,
+				227D5D8F30166D0C00BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		227D5D9030166D0C00BC9581 /* Build configuration list for PBXNativeTarget "BarpathLogger Watch App Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				227D5D9130166D0C00BC9581 /* Debug */,
+				227D5D9230166D0C00BC9581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 227D5D2C30166BA300BC9581 /* Project object */;
+}

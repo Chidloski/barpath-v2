@@ -1,0 +1,5782 @@
+[
+ {
+  "capture": "bench_117.5x1_20260808_113502",
+  "lift": "bench",
+  "video_stem": "bench_117.5x1_20260808",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 2891,
+  "fs": 100.0000000523869,
+  "expected_reps": 1,
+  "n_reps": 1,
+  "bounds_idx": [
+   [
+    1913,
+    2221
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.118900000001304,
+    22.187099999995553
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   27.064717
+  ],
+  "drift_tilt_deg_s": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_tilt_fitted": false,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.853204062237132,
+   0.521577250445278
+  ],
+  "axis_ratio": 17.55103210873463,
+  "excursion_cm": 5.428178809807506,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "dispersion needs >=2 reps"
+  ],
+  "blocked": [
+   "A3 vs_truth: bench sync: needs the rep cadence to tell a whole-rep ambiguity from a real one, and this capture has fewer than two reps. A bench single therefore cannot be synced by this route."
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.025,
+  "shortset_vs_truth": {
+   "n_reps": 1,
+   "n_compared": 1,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.8900000000055677,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.2617365364377984,
+   "pipeline_v_rms": 0.5110709755106471,
+   "pipeline_h_max": 2.0859438600496296,
+   "pipeline_v_max": 1.1223317837948443,
+   "raw_h_rms": 7.641006998608297,
+   "closed_h_rms": 1.9271763574335476,
+   "null_h_rms": 3.3383685044161346,
+   "beats_null": 2.6458522900836288,
+   "video_rom_cm": 26.44053855961495,
+   "video_fore_aft_cm": 7.869681326564759,
+   "video_top_residual_cm": 0.09995434114356253,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.2617365364377984,
+     "pipeline_v_rms": 0.5110709755106471,
+     "null_h_rms": 3.3383685044161346,
+     "closed_h_rms": 1.9271763574335476,
+     "video_rom_cm": 26.44053855961495,
+     "video_fore_aft_cm": 7.869681326564759
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "bench_90x4_20260824_140300",
+  "lift": "bench",
+  "video_stem": "bench_90x4_20260824",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3893,
+  "fs": 99.99999990686774,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2027,
+    2310
+   ],
+   [
+    2310,
+    2586
+   ],
+   [
+    2586,
+    2876
+   ],
+   [
+    2876,
+    3187
+   ]
+  ],
+  "bounds_t": [
+   [
+    20.25700000001234,
+    23.07600000000093
+   ],
+   [
+    23.086000000010245,
+    25.83400000000256
+   ],
+   [
+    25.844000000011874,
+    28.731999999989057
+   ],
+   [
+    28.74199999999837,
+    31.839999999996508
+   ]
+  ],
+  "impacts_idx": [
+   3332
+  ],
+  "rep_rom_cm": [
+   27.905145,
+   29.360999,
+   29.663435,
+   29.997422
+  ],
+  "drift_tilt_deg_s": [
+   0.011870248817753063,
+   -0.014362531505048147,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9309387977327895,
+   0.36517523858529655
+  ],
+  "axis_ratio": 23.59543349207523,
+  "excursion_cm": 9.27206011636232,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -5.309999999998993,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.6762775227235909,
+   "pipeline_v_rms": 1.201403656483579,
+   "pipeline_h_max": 3.2473157753296444,
+   "pipeline_v_max": 1.876878695889454,
+   "raw_h_rms": 54.76204633149595,
+   "closed_h_rms": 1.2399835773402275,
+   "null_h_rms": 4.019491069529148,
+   "beats_null": 2.3978673071976404,
+   "video_rom_cm": 31.564403118466657,
+   "video_fore_aft_cm": 7.205383747282733,
+   "video_top_residual_cm": 0.1978951866583163,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 4.088918508129956,
+     "pipeline_v_rms": 1.0431333981022795,
+     "null_h_rms": 3.7776576478926667,
+     "closed_h_rms": 2.138824809882216,
+     "video_rom_cm": 30.59862846752088,
+     "video_fore_aft_cm": 5.814522719264599
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.0774729682978563,
+     "pipeline_v_rms": 1.0703999773395387,
+     "null_h_rms": 1.9308972987026958,
+     "closed_h_rms": 0.35696145830069337,
+     "video_rom_cm": 31.50988943932408,
+     "video_fore_aft_cm": 6.678348498114708
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 0.31213015269891736,
+     "pipeline_v_rms": 1.3324073356276194,
+     "null_h_rms": 4.3193729511778916,
+     "closed_h_rms": 0.22806167634695987,
+     "video_rom_cm": 31.61891679760923,
+     "video_fore_aft_cm": 7.732418996450758
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.2750820771493254,
+     "pipeline_v_rms": 2.0549617738114296,
+     "null_h_rms": 4.26132449116563,
+     "closed_h_rms": 2.1230056963797614,
+     "video_rom_cm": 32.50527065958816,
+     "video_fore_aft_cm": 9.986708782398875
+    }
+   ]
+  },
+  "runtime_s": 0.663
+ },
+ {
+  "capture": "bench_92.5x6_1_20260808_114027",
+  "lift": "bench",
+  "video_stem": "bench_92.5x6_1_20260808",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 4039,
+  "fs": 100.0000000523869,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    1943,
+    2184
+   ],
+   [
+    2184,
+    2405
+   ],
+   [
+    2405,
+    2637
+   ],
+   [
+    2666,
+    2891
+   ],
+   [
+    2923,
+    3147
+   ],
+   [
+    3147,
+    3428
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.418599999989965,
+    21.81710000000021
+   ],
+   [
+    21.82709999999497,
+    24.02579999998852
+   ],
+   [
+    24.035799999997835,
+    26.344499999991967
+   ],
+   [
+    26.64429999999993,
+    28.88300000000163
+   ],
+   [
+    29.212799999993877,
+    31.441500000000815
+   ],
+   [
+    31.451499999995576,
+    34.2497999999905
+   ]
+  ],
+  "impacts_idx": [
+   3531
+  ],
+  "rep_rom_cm": [
+   27.414506,
+   28.32408,
+   28.412741,
+   29.62733,
+   29.219356,
+   29.46716
+  ],
+  "drift_tilt_deg_s": [
+   0.0015999998542036813,
+   0.002624801397251755,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9431574151136425,
+   0.33234634090982873
+  ],
+  "axis_ratio": 11.683621166131342,
+  "excursion_cm": 7.3836477838466505,
+  "confident": true,
+  "warnings": [
+   "1 high-g transients at the sample rate's limit (peak 8.8 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 0.5600000000019243,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 0.8422275688131582,
+   "pipeline_v_rms": 1.476025187961826,
+   "pipeline_h_max": 2.262487446783446,
+   "pipeline_v_max": 2.393656159573909,
+   "raw_h_rms": 39.90266294592219,
+   "closed_h_rms": 1.1643904697609628,
+   "null_h_rms": 3.940550979521724,
+   "beats_null": 4.678724759716225,
+   "video_rom_cm": 27.087776579121595,
+   "video_fore_aft_cm": 7.567942905113318,
+   "video_top_residual_cm": 0.10321666362031391,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 0.6509300007422307,
+     "pipeline_v_rms": 1.5612758582381323,
+     "null_h_rms": 2.0091141028533133,
+     "closed_h_rms": 1.0071034935204348,
+     "video_rom_cm": 25.855959642413275,
+     "video_fore_aft_cm": 5.460449572912409
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 0.7166111718056977,
+     "pipeline_v_rms": 1.3907745176855197,
+     "null_h_rms": 3.890352992048502,
+     "closed_h_rms": 0.8264048928136228,
+     "video_rom_cm": 26.143994648078962,
+     "video_fore_aft_cm": 8.99956239629463
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 0.7972305102963527,
+     "pipeline_v_rms": 1.1020307726426704,
+     "null_h_rms": 3.9907489669949463,
+     "closed_h_rms": 0.9400310723779843,
+     "video_rom_cm": 28.064513868056824,
+     "video_fore_aft_cm": 7.0632830296901785
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.4292039200093545,
+     "pipeline_v_rms": 1.9414842672629966,
+     "null_h_rms": 4.157447057953821,
+     "closed_h_rms": 1.4124597308953852,
+     "video_rom_cm": 26.821292997507403,
+     "video_fore_aft_cm": 6.290815287552218
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 3.3139471735672816,
+     "pipeline_v_rms": 2.4073530774157357,
+     "null_h_rms": 4.9517016709314925,
+     "closed_h_rms": 2.7108880762792436,
+     "video_rom_cm": 27.818149152690086,
+     "video_fore_aft_cm": 8.072602780536457
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 0.8872246273299635,
+     "pipeline_v_rms": 1.313557788203662,
+     "null_h_rms": 3.6964054908984494,
+     "closed_h_rms": 1.3216774460014908,
+     "video_rom_cm": 27.354260160735784,
+     "video_fore_aft_cm": 8.858288519468642
+    }
+   ]
+  },
+  "runtime_s": 0.855
+ },
+ {
+  "capture": "bench_92.5x6_2_20260808_114504",
+  "lift": "bench",
+  "video_stem": "bench_92.5x6_2_20260808",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4102,
+  "fs": 100.0000000523869,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    1880,
+    2115
+   ],
+   [
+    2115,
+    2349
+   ],
+   [
+    2349,
+    2608
+   ],
+   [
+    2608,
+    2873
+   ],
+   [
+    2873,
+    3137
+   ],
+   [
+    3137,
+    3440
+   ]
+  ],
+  "bounds_t": [
+   [
+    18.788799999994808,
+    21.12739999999758
+   ],
+   [
+    21.13739999999234,
+    23.466099999990547
+   ],
+   [
+    23.47609999999986,
+    26.05449999999837
+   ],
+   [
+    26.06449999999313,
+    28.702999999994063
+   ],
+   [
+    28.712899999998626,
+    31.341399999990244
+   ],
+   [
+    31.351399999999558,
+    34.369599999990896
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   26.451306,
+   27.261164,
+   27.922955,
+   27.927612,
+   27.544347,
+   27.902222
+  ],
+  "drift_tilt_deg_s": [
+   0.0030155578136688665,
+   0.0065239144429648155,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9184549676259269,
+   0.3955255648415885
+  ],
+  "axis_ratio": 6.141567170011761,
+  "excursion_cm": 7.381004204500795,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -5.384999999999005,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.522321644462283,
+   "pipeline_v_rms": 1.2719697725384638,
+   "pipeline_h_max": 2.795287842790394,
+   "pipeline_v_max": 2.1604270601132125,
+   "raw_h_rms": 11.428623478381967,
+   "closed_h_rms": 1.2959492481767338,
+   "null_h_rms": 4.295321662284778,
+   "beats_null": 2.8215598706815856,
+   "video_rom_cm": 27.48177564495502,
+   "video_fore_aft_cm": 8.40137336211953,
+   "video_top_residual_cm": 0.13062938191881596,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.079829624682351,
+     "pipeline_v_rms": 1.1926255595480488,
+     "null_h_rms": 3.462369166503698,
+     "closed_h_rms": 2.509842533917199,
+     "video_rom_cm": 24.758871876959994,
+     "video_fore_aft_cm": 10.583845757918539
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.2484043885559968,
+     "pipeline_v_rms": 0.8017878746652486,
+     "null_h_rms": 4.342487864057123,
+     "closed_h_rms": 1.5954343837835097,
+     "video_rom_cm": 27.9465447321519,
+     "video_fore_aft_cm": 8.198543411135173
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.4616187761187094,
+     "pipeline_v_rms": 0.7181948317814448,
+     "null_h_rms": 3.2026620852827676,
+     "closed_h_rms": 0.4832127720659331,
+     "video_rom_cm": 27.431053154618823,
+     "video_fore_aft_cm": 7.477189967082067
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.2999494825422424,
+     "pipeline_v_rms": 1.3513139855288785,
+     "null_h_rms": 4.427661257967649,
+     "closed_h_rms": 0.4764529466113452,
+     "video_rom_cm": 27.532498135291217,
+     "video_fore_aft_cm": 7.620880232472089
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 1.5830245128058564,
+     "pipeline_v_rms": 1.443343100350147,
+     "null_h_rms": 4.248155460512431,
+     "closed_h_rms": 2.1852107099975435,
+     "video_rom_cm": 27.85450069453368,
+     "video_fore_aft_cm": 9.098924770694449
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 2.19934521815478,
+     "pipeline_v_rms": 1.4803900543290642,
+     "null_h_rms": 5.221211838772251,
+     "closed_h_rms": 0.996464112569958,
+     "video_rom_cm": 26.498575854251584,
+     "video_fore_aft_cm": 8.604203313103888
+    }
+   ]
+  },
+  "runtime_s": 0.703
+ },
+ {
+  "capture": "bench_95x6_1_20260815_124650",
+  "lift": "bench",
+  "video_stem": "bench_95x6_1_20260815",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4536,
+  "fs": 99.99999997962732,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    1944,
+    2228
+   ],
+   [
+    2260,
+    2518
+   ],
+   [
+    2547,
+    2822
+   ],
+   [
+    2822,
+    3123
+   ],
+   [
+    3123,
+    3432
+   ],
+   [
+    3432,
+    3811
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.42790000000241,
+    22.25619999999617
+   ],
+   [
+    22.58600000000297,
+    25.15439999999944
+   ],
+   [
+    25.454200000000128,
+    28.19249999999738
+   ],
+   [
+    28.202499999999418,
+    31.200599999996484
+   ],
+   [
+    31.21059999999852,
+    34.288699999997334
+   ],
+   [
+    34.29869999999937,
+    38.07630000000063
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   28.354228,
+   29.378729,
+   29.983036,
+   30.191669,
+   29.030057,
+   29.846808
+  ],
+  "drift_tilt_deg_s": [
+   -0.0015390294668813146,
+   0.004487694297126774,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.902717435984756,
+   0.43023392563709806
+  ],
+  "axis_ratio": 1.8626310838717053,
+  "excursion_cm": 11.125975760478589,
+  "confident": false,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 12.989999999993675,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.1479941767989,
+   "pipeline_v_rms": 2.692103943882368,
+   "pipeline_h_max": 1.8857446957554178,
+   "pipeline_v_max": 4.744887434328667,
+   "raw_h_rms": 26.342753876244696,
+   "closed_h_rms": 1.4358579721197917,
+   "null_h_rms": 4.287818437162898,
+   "beats_null": 3.7350524278086272,
+   "video_rom_cm": 26.03669495836936,
+   "video_fore_aft_cm": 7.668424016632946,
+   "video_top_residual_cm": 0.11740668422601484,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.477555404681344,
+     "pipeline_v_rms": 3.6723878194102824,
+     "null_h_rms": 6.260658423621727,
+     "closed_h_rms": 1.6433094682637908,
+     "video_rom_cm": 23.301256930390128,
+     "video_fore_aft_cm": 10.210796628415803
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.3178486591638108,
+     "pipeline_v_rms": 3.1601326329171857,
+     "null_h_rms": 4.890859577220348,
+     "closed_h_rms": 1.2981615507872628,
+     "video_rom_cm": 26.754419929687774,
+     "video_fore_aft_cm": 7.296746659957643
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 0.8836424279292961,
+     "pipeline_v_rms": 2.918878476076345,
+     "null_h_rms": 3.3751737842710217,
+     "closed_h_rms": 0.3169634149844666,
+     "video_rom_cm": 25.941125354321127,
+     "video_fore_aft_cm": 6.193235505418494
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 0.9781396944339892,
+     "pipeline_v_rms": 2.4653294116883915,
+     "null_h_rms": 3.0568544985667216,
+     "closed_h_rms": 1.5735543934523206,
+     "video_rom_cm": 25.439349451254373,
+     "video_fore_aft_cm": 7.447994201059897
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 0.48706841809630363,
+     "pipeline_v_rms": 1.8824767570415872,
+     "null_h_rms": 4.720574222357781,
+     "closed_h_rms": 0.49173101897986166,
+     "video_rom_cm": 27.71897100070222,
+     "video_fore_aft_cm": 7.888853832205994
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 3.6171902208847238,
+     "pipeline_v_rms": 1.6364554609989022,
+     "null_h_rms": 3.855062651968013,
+     "closed_h_rms": 5.807601605437179,
+     "video_rom_cm": 26.132264562417596,
+     "video_fore_aft_cm": 12.98369204869067
+    }
+   ]
+  },
+  "runtime_s": 1.814
+ },
+ {
+  "capture": "bench_95x6_2_20260815_125223",
+  "lift": "bench",
+  "video_stem": "bench_95x6_2_20260815",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4392,
+  "fs": 99.99999997962732,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    1972,
+    2247
+   ],
+   [
+    2247,
+    2508
+   ],
+   [
+    2508,
+    2772
+   ],
+   [
+    2772,
+    3034
+   ],
+   [
+    3034,
+    3338
+   ],
+   [
+    3361,
+    3679
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.707699999999022,
+    22.445999999996275
+   ],
+   [
+    22.455999999998312,
+    25.054300000003423
+   ],
+   [
+    25.064299999998184,
+    27.692699999999604
+   ],
+   [
+    27.70270000000164,
+    30.311099999998987
+   ],
+   [
+    30.320999999996275,
+    33.34919999999693
+   ],
+   [
+    33.58899999999994,
+    36.75699999999779
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   25.926433,
+   28.785724,
+   27.761424,
+   27.536529,
+   26.530576,
+   27.269664
+  ],
+  "drift_tilt_deg_s": [
+   -0.0022419235706917185,
+   0.008160234711869165,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9096093346903686,
+   0.41546462935386547
+  ],
+  "axis_ratio": 9.602917796757712,
+  "excursion_cm": 11.745003471546989,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 7.0100000000029326,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.2203222937106846,
+   "pipeline_v_rms": 1.4584219941216905,
+   "pipeline_h_max": 1.896739503854311,
+   "pipeline_v_max": 2.8520032904796544,
+   "raw_h_rms": 24.832903283757602,
+   "closed_h_rms": 1.1829843644087985,
+   "null_h_rms": 4.45187413441553,
+   "beats_null": 3.648113418364695,
+   "video_rom_cm": 26.679040823069137,
+   "video_fore_aft_cm": 7.708172994263849,
+   "video_top_residual_cm": 0.1072669269130831,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.0239593092266457,
+     "pipeline_v_rms": 1.105313475280175,
+     "null_h_rms": 5.435252472613134,
+     "closed_h_rms": 1.3356114704053872,
+     "video_rom_cm": 25.305110810815247,
+     "video_fore_aft_cm": 8.199450315781643
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 0.8524589705957155,
+     "pipeline_v_rms": 2.3305250296463504,
+     "null_h_rms": 3.2735658440112365,
+     "closed_h_rms": 1.0303572584122096,
+     "video_rom_cm": 25.26660545573317,
+     "video_fore_aft_cm": 5.356614446527444
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 0.6959292351798139,
+     "pipeline_v_rms": 2.1261737605555253,
+     "null_h_rms": 3.4580826087683016,
+     "closed_h_rms": 0.8646447913151503,
+     "video_rom_cm": 26.312477818860426,
+     "video_fore_aft_cm": 7.071136688356056
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.5881856168256534,
+     "pipeline_v_rms": 1.0248720690648228,
+     "null_h_rms": 4.57992764557244,
+     "closed_h_rms": 1.4212706836708993,
+     "video_rom_cm": 27.04560382727785,
+     "video_fore_aft_cm": 8.092552920590823
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 0.7542801480323652,
+     "pipeline_v_rms": 0.9605174156839905,
+     "null_h_rms": 4.779180281793547,
+     "closed_h_rms": 0.7010896011923226,
+     "video_rom_cm": 28.62868177710989,
+     "video_fore_aft_cm": 7.416685076049428
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 1.9073594434253698,
+     "pipeline_v_rms": 1.811530512963206,
+     "null_h_rms": 4.323820623258621,
+     "closed_h_rms": 2.2152216981812076,
+     "video_rom_cm": 27.237674472592445,
+     "video_fore_aft_cm": 7.999660912478271
+    }
+   ]
+  },
+  "runtime_s": 0.614
+ },
+ {
+  "capture": "bench_pause_105x2_20260824_135702",
+  "lift": "bench",
+  "video_stem": "bench_pause_105x2_20260824",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3701,
+  "fs": 99.99999990686774,
+  "expected_reps": 2,
+  "n_reps": 2,
+  "bounds_idx": [
+   [
+    1974,
+    2380
+   ],
+   [
+    2464,
+    2970
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.7269999999844,
+    23.77400000000489
+   ],
+   [
+    24.623999999981606,
+    29.669999999983702
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   25.419815,
+   25.950164
+  ],
+  "drift_tilt_deg_s": [
+   -0.008107931404381668,
+   0.0032172100442179686,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9094082795510736,
+   0.41590453361794005
+  ],
+  "axis_ratio": 15.33495959349215,
+  "excursion_cm": 7.261274034376959,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 2,
+   "n_compared": 2,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -4.7149999999989,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.6298302491803747,
+   "pipeline_v_rms": 4.316896162368938,
+   "pipeline_h_max": 2.3857524488632085,
+   "pipeline_v_max": 6.1075645677451575,
+   "raw_h_rms": 13.212949714492664,
+   "closed_h_rms": 1.3524886442167259,
+   "null_h_rms": 4.96723356126273,
+   "beats_null": 3.0476999452922793,
+   "video_rom_cm": 32.57083971005177,
+   "video_fore_aft_cm": 8.490491053374633,
+   "video_top_residual_cm": 0.3343303946767746,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 0.7240779748636744,
+     "pipeline_v_rms": 2.696105966912998,
+     "null_h_rms": 4.352379862676433,
+     "closed_h_rms": 0.945569005959046,
+     "video_rom_cm": 32.09864410806889,
+     "video_fore_aft_cm": 7.965901074031874
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.535582523497075,
+     "pipeline_v_rms": 5.937686357824878,
+     "null_h_rms": 5.582087259849026,
+     "closed_h_rms": 1.7594082824744055,
+     "video_rom_cm": 33.04303531203466,
+     "video_fore_aft_cm": 9.015081032717394
+    }
+   ]
+  },
+  "runtime_s": 0.627,
+  "shortset_vs_truth": {
+   "n_reps": 2,
+   "n_compared": 2,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -4.714999999979952,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.6298302491337058,
+   "pipeline_v_rms": 4.316896162286235,
+   "pipeline_h_max": 2.38575244874316,
+   "pipeline_v_max": 6.107564567567297,
+   "raw_h_rms": 13.212949714480517,
+   "closed_h_rms": 1.352488644211133,
+   "null_h_rms": 4.967233561239537,
+   "beats_null": 3.0476999453653173,
+   "video_rom_cm": 32.570839709987226,
+   "video_fore_aft_cm": 8.490491053468,
+   "video_top_residual_cm": 0.3343303946767746,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 0.7240779747924921,
+     "pipeline_v_rms": 2.6961059667971226,
+     "null_h_rms": 4.352379862645151,
+     "closed_h_rms": 0.9455690059525649,
+     "video_rom_cm": 32.098644107905145,
+     "video_fore_aft_cm": 7.965901074042374
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.5355825234749196,
+     "pipeline_v_rms": 5.937686357775347,
+     "null_h_rms": 5.582087259833923,
+     "closed_h_rms": 1.7594082824697013,
+     "video_rom_cm": 33.043035312069314,
+     "video_fore_aft_cm": 9.015081032893626
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "bench_spoto_80x5_1_20260820_133638",
+  "lift": "bench",
+  "video_stem": "bench_spoto_80x5_1_20260820",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3876,
+  "fs": 99.99999990686774,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    1892,
+    2169
+   ],
+   [
+    2169,
+    2422
+   ],
+   [
+    2422,
+    2676
+   ],
+   [
+    2676,
+    2925
+   ],
+   [
+    2925,
+    3183
+   ]
+  ],
+  "bounds_t": [
+   [
+    18.909000000014203,
+    21.667000000015832
+   ],
+   [
+    21.677000000025146,
+    24.19600000002538
+   ],
+   [
+    24.206000000005588,
+    26.734000000025844
+   ],
+   [
+    26.744000000006054,
+    29.22300000002724
+   ],
+   [
+    29.23300000000745,
+    31.802000000025146
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   22.024756,
+   26.629711,
+   27.658606,
+   27.119894,
+   26.008623
+  ],
+  "drift_tilt_deg_s": [
+   -0.008269029456769939,
+   0.0005637700039517877,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.8074604932036539,
+   0.5899216489630739
+  ],
+  "axis_ratio": 3.187655012882696,
+  "excursion_cm": 5.744581866821241,
+  "confident": false,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 5,
+   "n_compared": 5,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 2.7350000000022643,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.6907217405407686,
+   "pipeline_v_rms": 0.8232223344833648,
+   "pipeline_h_max": 2.503617581492813,
+   "pipeline_v_max": 1.299853958451458,
+   "raw_h_rms": 8.190963452426168,
+   "closed_h_rms": 1.7459835946398123,
+   "null_h_rms": 4.259061502248854,
+   "beats_null": 2.5190789235883457,
+   "video_rom_cm": 25.32247386231394,
+   "video_fore_aft_cm": 7.2484045360418525,
+   "video_top_residual_cm": 0.19206798842213346,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 4.012256376903181,
+     "pipeline_v_rms": 0.3264732214640186,
+     "null_h_rms": 5.689235357988142,
+     "closed_h_rms": 1.6484876209367223,
+     "video_rom_cm": 22.39205106225328,
+     "video_fore_aft_cm": 8.572038015007614
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.6907217405407686,
+     "pipeline_v_rms": 1.22751975064007,
+     "null_h_rms": 4.237644022916727,
+     "closed_h_rms": 1.903931034223438,
+     "video_rom_cm": 25.32247386231394,
+     "video_fore_aft_cm": 7.096836706165657
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.202635990053635,
+     "pipeline_v_rms": 2.2342857730930943,
+     "null_h_rms": 4.259061502248854,
+     "closed_h_rms": 1.7459835946398123,
+     "video_rom_cm": 24.96061732603657,
+     "video_fore_aft_cm": 8.614734359049296
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.2795435091482008,
+     "pipeline_v_rms": 0.7573232203118317,
+     "null_h_rms": 4.46574930668353,
+     "closed_h_rms": 0.5466432766752177,
+     "video_rom_cm": 26.380174120454807,
+     "video_fore_aft_cm": 7.2484045360418525
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 2.3726527056861433,
+     "pipeline_v_rms": 0.8232223344833648,
+     "null_h_rms": 3.453714457253485,
+     "closed_h_rms": 2.4450628501317757,
+     "video_rom_cm": 26.264395048855032,
+     "video_fore_aft_cm": 5.308355755527242
+    }
+   ]
+  },
+  "runtime_s": 0.573
+ },
+ {
+  "capture": "bench_spoto_80x5_2_20260820_134112",
+  "lift": "bench",
+  "video_stem": "bench_spoto_80x5_2_20260820",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4053,
+  "fs": 99.99999990686774,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    2016,
+    2328
+   ],
+   [
+    2328,
+    2595
+   ],
+   [
+    2595,
+    2856
+   ],
+   [
+    2856,
+    3113
+   ],
+   [
+    3113,
+    3363
+   ]
+  ],
+  "bounds_t": [
+   [
+    20.14900000000489,
+    23.256999999983236
+   ],
+   [
+    23.26699999999255,
+    25.926000000006752
+   ],
+   [
+    25.93599999998696,
+    28.5339999999851
+   ],
+   [
+    28.543999999994412,
+    31.103000000002794
+   ],
+   [
+    31.112999999983003,
+    33.60099999999511
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   23.313148,
+   25.809757,
+   25.674792,
+   25.828094,
+   25.219751
+  ],
+  "drift_tilt_deg_s": [
+   0.005636629407365479,
+   0.008087178124717584,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9217316164585181,
+   0.3878283476240067
+  ],
+  "axis_ratio": 9.816463958531685,
+  "excursion_cm": 9.473640488645426,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [
+   "A3 vs_truth: sync refused: the correlation puts the video +7.110 s from the IMU clock and the per-rep bottoms put it +4.502 s, a disagreement of 0.99 rep periods against a 0.25 tolerance. The correlation identifies a lag only up to one whole rep and this is what that failure looks like; scoring per rep through it would pair each video rep with the wrong window"
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.582
+ },
+ {
+  "capture": "bench_spoto_95x5_1_20260806_114848",
+  "lift": "bench",
+  "video_stem": "bench_spoto_95x5_1_20260806",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4062,
+  "fs": 99.99999997962732,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    1948,
+    2193
+   ],
+   [
+    2193,
+    2457
+   ],
+   [
+    2457,
+    2749
+   ],
+   [
+    2749,
+    3051
+   ],
+   [
+    3114,
+    3376
+   ]
+  ],
+  "bounds_t": [
+   [
+    19.46689999999944,
+    21.905299999998533
+   ],
+   [
+    21.915299999993294,
+    24.543499999999767
+   ],
+   [
+    24.55349999999453,
+    27.461499999997613
+   ],
+   [
+    27.47149999999965,
+    30.479499999994005
+   ],
+   [
+    31.11909999999625,
+    33.72739999999612
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   25.242729,
+   27.671284,
+   27.673996,
+   27.964119,
+   26.593483
+  ],
+  "drift_tilt_deg_s": [
+   0.0007746723717000298,
+   0.007411248303744545,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9585124493592658,
+   0.2850506699225607
+  ],
+  "axis_ratio": 5.766059013231902,
+  "excursion_cm": 6.138148477492402,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 5,
+   "n_compared": 5,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 0.5700000000019259,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.2311287025691304,
+   "pipeline_v_rms": 1.8249766414912358,
+   "pipeline_h_max": 2.3482287109346682,
+   "pipeline_v_max": 2.8615285124465095,
+   "raw_h_rms": 58.522959861992405,
+   "closed_h_rms": 1.7478341352386364,
+   "null_h_rms": 3.3270046612794264,
+   "beats_null": 2.702401994475966,
+   "video_rom_cm": 25.07434346032933,
+   "video_fore_aft_cm": 5.941993724732482,
+   "video_top_residual_cm": 0.11933424467067111,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.4272636729052786,
+     "pipeline_v_rms": 1.8249766414912358,
+     "null_h_rms": 3.4931573917928316,
+     "closed_h_rms": 3.2439392656354817,
+     "video_rom_cm": 23.960465572810303,
+     "video_fore_aft_cm": 7.497092341179111
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.125984368932579,
+     "pipeline_v_rms": 1.1119740041404873,
+     "null_h_rms": 2.1330477800265846,
+     "closed_h_rms": 0.7134562780478899,
+     "video_rom_cm": 27.854108224686332,
+     "video_fore_aft_cm": 5.941993724732482
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.2311287025691304,
+     "pipeline_v_rms": 1.8316044727009946,
+     "null_h_rms": 2.8117364900678,
+     "closed_h_rms": 1.7478341352386364,
+     "video_rom_cm": 24.785195192046725,
+     "video_fore_aft_cm": 5.775241775360854
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 0.5399416271878306,
+     "pipeline_v_rms": 3.0389306506931044,
+     "null_h_rms": 3.3270046612794264,
+     "closed_h_rms": 0.39174589536524346,
+     "video_rom_cm": 25.07434346032933,
+     "video_fore_aft_cm": 5.702823855996093
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 2.4277389256724504,
+     "pipeline_v_rms": 1.6742350040206158,
+     "null_h_rms": 4.65512096905987,
+     "closed_h_rms": 2.207886509207412,
+     "video_rom_cm": 25.48262497311432,
+     "video_fore_aft_cm": 7.287520452672798
+    }
+   ]
+  },
+  "runtime_s": 0.602
+ },
+ {
+  "capture": "bench_spoto_95x5_2_20260806_115656",
+  "lift": "bench",
+  "video_stem": "bench_spoto_95x5_2_20260806",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3924,
+  "fs": 99.99999997962732,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    1898,
+    2170
+   ],
+   [
+    2170,
+    2422
+   ],
+   [
+    2422,
+    2676
+   ],
+   [
+    2676,
+    2967
+   ],
+   [
+    2967,
+    3247
+   ]
+  ],
+  "bounds_t": [
+   [
+    18.96809999999823,
+    21.676399999996647
+   ],
+   [
+    21.686399999998685,
+    24.194799999997485
+   ],
+   [
+    24.204799999999523,
+    26.733199999995122
+   ],
+   [
+    26.74319999999716,
+    29.641399999993155
+   ],
+   [
+    29.651399999995192,
+    32.43959999999788
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   25.870462,
+   27.841484,
+   27.290692,
+   27.637036,
+   24.99146
+  ],
+  "drift_tilt_deg_s": [
+   0.0009546320615174103,
+   0.0011864860345446669,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": [
+   0
+  ],
+  "axis": [
+   0.9270205438963058,
+   0.37501054811057977
+  ],
+  "axis_ratio": 6.1483901496969535,
+  "excursion_cm": 6.3291743622909795,
+  "confident": true,
+  "warnings": [],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 5,
+   "n_compared": 5,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.5399999999982477,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": null,
+   "pipeline_h_rms": 1.995483419255439,
+   "pipeline_v_rms": 1.8223237169490925,
+   "pipeline_h_max": 3.0556051437825174,
+   "pipeline_v_max": 3.241256924353336,
+   "raw_h_rms": 141.66279159633476,
+   "closed_h_rms": 2.3465669363933452,
+   "null_h_rms": 3.7102643170953726,
+   "beats_null": 1.859331067997427,
+   "video_rom_cm": 24.401491882495236,
+   "video_fore_aft_cm": 6.337058952342743,
+   "video_top_residual_cm": 0.2792193790365607,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 4.5973933129929705,
+     "pipeline_v_rms": 2.5714442679764207,
+     "null_h_rms": 5.163120282086838,
+     "closed_h_rms": 4.105764922590828,
+     "video_rom_cm": 23.385230836163444,
+     "video_fore_aft_cm": 7.6163775593631
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.6335427220241105,
+     "pipeline_v_rms": 1.793959868259836,
+     "null_h_rms": 2.3415647172833216,
+     "closed_h_rms": 0.6462987924691269,
+     "video_rom_cm": 25.480730950343244,
+     "video_fore_aft_cm": 6.274763929174114
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.5034821576614212,
+     "pipeline_v_rms": 1.8223237169490925,
+     "null_h_rms": 2.092411843049613,
+     "closed_h_rms": 2.3465669363933452,
+     "video_rom_cm": 24.401491882495236,
+     "video_fore_aft_cm": 5.672921073089767
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.995483419255439,
+     "pipeline_v_rms": 1.8430946435520064,
+     "null_h_rms": 3.7102643170953726,
+     "closed_h_rms": 1.5866006522922544,
+     "video_rom_cm": 25.0716749241223,
+     "video_fore_aft_cm": 6.337058952342743
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 2.4140595966533738,
+     "pipeline_v_rms": 1.148871700862957,
+     "null_h_rms": 4.513924635681849,
+     "closed_h_rms": 3.506094685480368,
+     "video_rom_cm": 23.397610346247603,
+     "video_fore_aft_cm": 9.033294664225823
+    }
+   ]
+  },
+  "runtime_s": 0.659
+ },
+ {
+  "capture": "deadlift_150x4_1_20260808_121648",
+  "lift": "deadlift",
+  "video_stem": "deadlift_150x4_1_20260808",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3044,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    1032,
+    1345
+   ],
+   [
+    1345,
+    1657
+   ],
+   [
+    1657,
+    1962
+   ],
+   [
+    1962,
+    2361
+   ]
+  ],
+  "bounds_t": [
+   [
+    10.313200000004144,
+    13.431100000001607
+   ],
+   [
+    13.441099999996368,
+    16.54910000000382
+   ],
+   [
+    16.55909999999858,
+    19.597099999999045
+   ],
+   [
+    19.607099999993807,
+    23.584499999997206
+   ]
+  ],
+  "impacts_idx": [
+   1344,
+   1656,
+   1961,
+   2360
+  ],
+  "rep_rom_cm": [
+   56.329898,
+   57.795674,
+   56.219053,
+   58.831316
+  ],
+  "drift_tilt_deg_s": [
+   0.040308258667188436,
+   0.003124355523432029,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5892021996071078,
+   0.8079856236209565
+  ],
+  "axis_ratio": 1.481937395026371,
+  "excursion_cm": 10.251757388121737,
+  "confident": false,
+  "warnings": [
+   "10 high-g transients at the sample rate's limit (peak 14.1 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": -0.5320195308356196,
+   "sync_slope": 1.0018171339406743,
+   "sync_rms_ms": 8.805530116426162,
+   "sync_drift_pct": 0.1817133940674287,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 3.0616060672735124,
+   "pipeline_v_rms": 3.4914374056104798,
+   "pipeline_h_max": 5.774455818157954,
+   "pipeline_v_max": 6.117087263548292,
+   "raw_h_rms": 437.74641632942837,
+   "closed_h_rms": 2.3066519797086924,
+   "null_h_rms": 2.222907463512942,
+   "beats_null": 0.7260592691118272,
+   "video_rom_cm": 56.748706038231404,
+   "video_fore_aft_cm": 7.387346701387976,
+   "video_top_residual_cm": 0.19563870010963824,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.359754323106463,
+     "pipeline_v_rms": 1.6751473469439588,
+     "null_h_rms": 2.4079210385509615,
+     "closed_h_rms": 1.3090758022954043,
+     "video_rom_cm": 56.62557815038406,
+     "video_fore_aft_cm": 7.717559902636722
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 3.7995148210889758,
+     "pipeline_v_rms": 4.653928399784166,
+     "null_h_rms": 2.6790371313395034,
+     "closed_h_rms": 4.036631944819957,
+     "video_rom_cm": 56.87183392607874,
+     "video_fore_aft_cm": 7.227258367966599
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 3.15011649618293,
+     "pipeline_v_rms": 2.390193712276751,
+     "null_h_rms": 1.59145118641369,
+     "closed_h_rms": 2.4021931192065424,
+     "video_rom_cm": 55.50359581063361,
+     "video_fore_aft_cm": 5.318975774061113
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.9730956383640943,
+     "pipeline_v_rms": 4.592681098944209,
+     "null_h_rms": 2.037893888474923,
+     "closed_h_rms": 2.211110840210842,
+     "video_rom_cm": 58.11937928537043,
+     "video_fore_aft_cm": 7.547435034809352
+    }
+   ]
+  },
+  "runtime_s": 0.186
+ },
+ {
+  "capture": "deadlift_155x5_1_20260815_133343",
+  "lift": "deadlift",
+  "video_stem": "deadlift_155x5_1_20260815",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3525,
+  "fs": 100.0000000523869,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    899,
+    1306
+   ],
+   [
+    1306,
+    1770
+   ],
+   [
+    1770,
+    2083
+   ],
+   [
+    2083,
+    2432
+   ],
+   [
+    2432,
+    2914
+   ]
+  ],
+  "bounds_t": [
+   [
+    8.984400000001187,
+    13.04189999999653
+   ],
+   [
+    13.051900000005844,
+    17.679100000008475
+   ],
+   [
+    17.689100000003236,
+    20.807199999995646
+   ],
+   [
+    20.81720000000496,
+    24.294999999998254
+   ],
+   [
+    24.305000000007567,
+    29.112099999998463
+   ]
+  ],
+  "impacts_idx": [
+   1305,
+   1769,
+   2082,
+   2431,
+   2913
+  ],
+  "rep_rom_cm": [
+   55.30034,
+   60.773348,
+   56.427285,
+   53.805671,
+   54.191847
+  ],
+  "drift_tilt_deg_s": [
+   0.01368774189210957,
+   0.013387651074261861,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5993526738874793,
+   0.8004850856224175
+  ],
+  "axis_ratio": 4.716867005770993,
+  "excursion_cm": 18.387284717905068,
+  "confident": true,
+  "warnings": [
+   "12 high-g transients at the sample rate's limit (peak 16.6 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 5,
+   "n_compared": 5,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 15.691322886238629,
+   "sync_slope": 1.0019829892210683,
+   "sync_rms_ms": 5.6726403535052485,
+   "sync_drift_pct": 0.1982989221068321,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 3.9270825735785575,
+   "pipeline_v_rms": 2.9501806835557605,
+   "pipeline_h_max": 7.175318805774755,
+   "pipeline_v_max": 5.470678190561619,
+   "raw_h_rms": 263.73344795792764,
+   "closed_h_rms": 5.157719244887895,
+   "null_h_rms": 2.235307565177758,
+   "beats_null": 0.569203097540379,
+   "video_rom_cm": 54.6310691526274,
+   "video_fore_aft_cm": 6.023582763575845,
+   "video_top_residual_cm": 0.21112443852738078,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 4.507794702767316,
+     "pipeline_v_rms": 2.9501806835557605,
+     "null_h_rms": 1.8191372406386421,
+     "closed_h_rms": 5.157719244887895,
+     "video_rom_cm": 53.40109303978012,
+     "video_fore_aft_cm": 4.662108131626563
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 4.47337799207345,
+     "pipeline_v_rms": 4.30636482422996,
+     "null_h_rms": 1.664685965785306,
+     "closed_h_rms": 5.416497353703493,
+     "video_rom_cm": 54.95527901316494,
+     "video_fore_aft_cm": 5.601156132394517
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 3.9270825735785575,
+     "pipeline_v_rms": 4.4494312726821725,
+     "null_h_rms": 2.463392726671745,
+     "closed_h_rms": 5.271215453059871,
+     "video_rom_cm": 55.07619930039242,
+     "video_fore_aft_cm": 6.4403111223130445
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 3.636572822018444,
+     "pipeline_v_rms": 2.4514336093664024,
+     "null_h_rms": 2.476119998537552,
+     "closed_h_rms": 3.5666506163080163,
+     "video_rom_cm": 53.0352982338678,
+     "video_fore_aft_cm": 6.023582763575845
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 3.1384337762958814,
+     "pipeline_v_rms": 1.1065891546799083,
+     "null_h_rms": 2.235307565177758,
+     "closed_h_rms": 2.7716015662783304,
+     "video_rom_cm": 54.6310691526274,
+     "video_fore_aft_cm": 8.693023464516608
+    }
+   ]
+  },
+  "runtime_s": 0.219
+ },
+ {
+  "capture": "deadlift_160x4_2_20260808_122319",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x4_2_20260808",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3000,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    1026,
+    1352
+   ],
+   [
+    1352,
+    1640
+   ],
+   [
+    1640,
+    1965
+   ],
+   [
+    1965,
+    2389
+   ]
+  ],
+  "bounds_t": [
+   [
+    10.25329999999667,
+    13.50119999999879
+   ],
+   [
+    13.51119999999355,
+    16.379300000000512
+   ],
+   [
+    16.389299999995274,
+    19.62720000000263
+   ],
+   [
+    19.637199999997392,
+    23.864399999991292
+   ]
+  ],
+  "impacts_idx": [
+   1351,
+   1639,
+   1964,
+   2388
+  ],
+  "rep_rom_cm": [
+   54.713023,
+   56.088821,
+   55.421304,
+   55.017208
+  ],
+  "drift_tilt_deg_s": [
+   0.03722927513158497,
+   0.019204539023903917,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.6201296851586728,
+   0.784499313948078
+  ],
+  "axis_ratio": 1.9109796887143147,
+  "excursion_cm": 12.962493957557319,
+  "confident": false,
+  "warnings": [
+   "7 high-g transients at the sample rate's limit (peak 14.9 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 0.3677636281420949,
+   "sync_slope": 1.0039548932187903,
+   "sync_rms_ms": 9.243859789192843,
+   "sync_drift_pct": 0.39548932187902786,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.4436214601041844,
+   "pipeline_v_rms": 3.348240764317965,
+   "pipeline_h_max": 5.51329016472142,
+   "pipeline_v_max": 5.877260836686394,
+   "raw_h_rms": 339.8386812487064,
+   "closed_h_rms": 2.4362812526754087,
+   "null_h_rms": 1.584742493498307,
+   "beats_null": 0.6485220887815992,
+   "video_rom_cm": 54.46017275992508,
+   "video_fore_aft_cm": 5.090191840143735,
+   "video_top_residual_cm": 0.2795186758042483,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.0134055033384493,
+     "pipeline_v_rms": 2.406090473514271,
+     "null_h_rms": 1.4309560140840873,
+     "closed_h_rms": 1.699496348193781,
+     "video_rom_cm": 55.189139778489604,
+     "video_fore_aft_cm": 3.6303416987072525
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.868107200460684,
+     "pipeline_v_rms": 7.5099820770690355,
+     "null_h_rms": 1.5899067818082677,
+     "closed_h_rms": 3.173066157157036,
+     "video_rom_cm": 53.50439228818724,
+     "video_fore_aft_cm": 4.124765259184347
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 2.0191357197476845,
+     "pipeline_v_rms": 4.290391055121659,
+     "null_h_rms": 1.579578205188346,
+     "closed_h_rms": 1.5481240929974198,
+     "video_rom_cm": 54.48492255115212,
+     "video_fore_aft_cm": 6.055618421103122
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 3.1299365836207147,
+     "pipeline_v_rms": 2.343471335033764,
+     "null_h_rms": 4.0692350447008945,
+     "closed_h_rms": 3.720671456838333,
+     "video_rom_cm": 54.43542296869804,
+     "video_fore_aft_cm": 9.776871227754413
+    }
+   ]
+  },
+  "runtime_s": 0.183
+ },
+ {
+  "capture": "deadlift_160x5_2_20260815_134017",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x5_2_20260815",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3164,
+  "fs": 100.0000000523869,
+  "expected_reps": 5,
+  "n_reps": 5,
+  "bounds_idx": [
+   [
+    866,
+    1182
+   ],
+   [
+    1182,
+    1479
+   ],
+   [
+    1479,
+    1782
+   ],
+   [
+    1782,
+    2109
+   ],
+   [
+    2109,
+    2475
+   ]
+  ],
+  "bounds_t": [
+   [
+    8.654800000003888,
+    11.802899999995134
+   ],
+   [
+    11.812900000004447,
+    14.771099999998114
+   ],
+   [
+    14.781100000007427,
+    17.799299999998766
+   ],
+   [
+    17.80930000000808,
+    21.067299999995157
+   ],
+   [
+    21.07730000000447,
+    24.72509999999602
+   ]
+  ],
+  "impacts_idx": [
+   1181,
+   1478,
+   1781,
+   2108,
+   2474
+  ],
+  "rep_rom_cm": [
+   55.16377,
+   55.842598,
+   54.905571,
+   54.088673,
+   53.880103
+  ],
+  "drift_tilt_deg_s": [
+   0.005727810511794444,
+   0.0018995136011078044,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5698982397432306,
+   0.8217152769284305
+  ],
+  "axis_ratio": 4.201575705214531,
+  "excursion_cm": 10.056492739181945,
+  "confident": true,
+  "warnings": [
+   "21 high-g transients at the sample rate's limit (peak 18.3 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 5,
+   "n_compared": 5,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 17.18385132394794,
+   "sync_slope": 0.999797151765883,
+   "sync_rms_ms": 15.259735859687844,
+   "sync_drift_pct": -0.020284823411698127,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.862340461115947,
+   "pipeline_v_rms": 2.8464645627527134,
+   "pipeline_h_max": 7.019912356462397,
+   "pipeline_v_max": 4.85372950889621,
+   "raw_h_rms": 245.63417203600682,
+   "closed_h_rms": 3.261893171939049,
+   "null_h_rms": 1.9959739897443423,
+   "beats_null": 0.6973223545064124,
+   "video_rom_cm": 55.69636188695488,
+   "video_fore_aft_cm": 6.420017107887409,
+   "video_top_residual_cm": 0.25167985344436833,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 3.542055785893398,
+     "pipeline_v_rms": 0.8534181844106472,
+     "null_h_rms": 2.956636274201797,
+     "closed_h_rms": 2.4266344198316685,
+     "video_rom_cm": 56.191247392618074,
+     "video_fore_aft_cm": 6.420017107887409
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 6.313477650039018,
+     "pipeline_v_rms": 3.242157022268652,
+     "null_h_rms": 2.6464805014325687,
+     "closed_h_rms": 4.462209093239498,
+     "video_rom_cm": 56.0409697622279,
+     "video_fore_aft_cm": 6.997998798753735
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 2.664248889216923,
+     "pipeline_v_rms": 1.5782081598505096,
+     "null_h_rms": 1.506571350577712,
+     "closed_h_rms": 3.9144707443126543,
+     "video_rom_cm": 55.11895759013991,
+     "video_fore_aft_cm": 3.7169854147484136
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.843551869201101,
+     "pipeline_v_rms": 2.8464645627527134,
+     "null_h_rms": 1.9959739897443423,
+     "closed_h_rms": 3.261893171939049,
+     "video_rom_cm": 55.69636188695488,
+     "video_fore_aft_cm": 9.689582362904442
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 2.862340461115947,
+     "pipeline_v_rms": 5.18474850099365,
+     "null_h_rms": 0.8429430345549684,
+     "closed_h_rms": 2.5810142965129925,
+     "video_rom_cm": 54.16331400818588,
+     "video_fore_aft_cm": 2.971467082528071
+    }
+   ]
+  },
+  "runtime_s": 0.185
+ },
+ {
+  "capture": "deadlift_160x6_1_20260804_104711",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x6_1_20260804",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 3691,
+  "fs": 100.0000000160071,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    1047,
+    1355
+   ],
+   [
+    1355,
+    1637
+   ],
+   [
+    1637,
+    1927
+   ],
+   [
+    1927,
+    2236
+   ],
+   [
+    2236,
+    2544
+   ],
+   [
+    2544,
+    2955
+   ]
+  ],
+  "bounds_t": [
+   [
+    10.463599999999133,
+    13.531800000000658
+   ],
+   [
+    13.541799999999057,
+    16.350099999999657
+   ],
+   [
+    16.360100000001694,
+    19.24829999999929
+   ],
+   [
+    19.258300000001327,
+    22.33650000000125
+   ],
+   [
+    22.34649999999965,
+    25.414600000000064
+   ],
+   [
+    25.4246000000021,
+    29.52219999999943
+   ]
+  ],
+  "impacts_idx": [
+   1354,
+   1636,
+   1926,
+   2235,
+   2543,
+   2954
+  ],
+  "rep_rom_cm": [
+   56.688781,
+   58.210191,
+   57.628957,
+   57.273099,
+   57.912199,
+   56.136125
+  ],
+  "drift_tilt_deg_s": [
+   0.032209725979965735,
+   -0.039966376356398325,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.6578397312405697,
+   0.7531579435957207
+  ],
+  "axis_ratio": 1.3321683139295832,
+  "excursion_cm": 8.771431093236842,
+  "confident": false,
+  "warnings": [
+   "17 high-g transients at the sample rate's limit (peak 17.4 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 0.6791909488815498,
+   "sync_slope": 1.0006963491771226,
+   "sync_rms_ms": 9.521543753276593,
+   "sync_drift_pct": 0.06963491771225794,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 1.9592738668392236,
+   "pipeline_v_rms": 3.178974734079193,
+   "pipeline_h_max": 3.757933674560485,
+   "pipeline_v_max": 4.7082895842845165,
+   "raw_h_rms": 98.45744216202817,
+   "closed_h_rms": 2.1207668502124366,
+   "null_h_rms": 1.6273800722651017,
+   "beats_null": 0.8306036740491284,
+   "video_rom_cm": 57.17390496098902,
+   "video_fore_aft_cm": 5.159933454314963,
+   "video_top_residual_cm": 0.08890933519267305,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.4420532469437546,
+     "pipeline_v_rms": 2.0597328375528945,
+     "null_h_rms": 3.2377894595328285,
+     "closed_h_rms": 0.7990995696667447,
+     "video_rom_cm": 57.56374283277207,
+     "video_fore_aft_cm": 5.5429796538505824
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.6775249981954299,
+     "pipeline_v_rms": 3.408707698466644,
+     "null_h_rms": 1.4287166967649256,
+     "closed_h_rms": 1.7378200399533226,
+     "video_rom_cm": 57.840598188043344,
+     "video_fore_aft_cm": 4.941514070521916
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 2.9451541420915692,
+     "pipeline_v_rms": 3.307166273481863,
+     "null_h_rms": 1.5217402509598275,
+     "closed_h_rms": 2.5037136604715506,
+     "video_rom_cm": 56.5971202803284,
+     "video_fore_aft_cm": 4.353463833418231
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.0673103811285172,
+     "pipeline_v_rms": 3.285848871585511,
+     "null_h_rms": 1.3716716401175313,
+     "closed_h_rms": 1.243563436209361,
+     "video_rom_cm": 56.814208684112586,
+     "video_fore_aft_cm": 5.120151299982765
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 2.2410227354830172,
+     "pipeline_v_rms": 3.0721005965728754,
+     "null_h_rms": 1.733019893570376,
+     "closed_h_rms": 2.5813506663262933,
+     "video_rom_cm": 57.53360123786546,
+     "video_fore_aft_cm": 5.199715608647161
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 3.2301194803936686,
+     "pipeline_v_rms": 2.3325204902011603,
+     "null_h_rms": 1.8135458022954645,
+     "closed_h_rms": 2.631578199068583,
+     "video_rom_cm": 56.06309639527029,
+     "video_fore_aft_cm": 5.475647629034852
+    }
+   ]
+  },
+  "runtime_s": 0.268
+ },
+ {
+  "capture": "deadlift_160x6_1_20260818_123507",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x6_1_20260818",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 5307,
+  "fs": 100.0000000523869,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    2351,
+    2749
+   ],
+   [
+    2749,
+    3077
+   ],
+   [
+    3077,
+    3438
+   ],
+   [
+    3438,
+    3835
+   ],
+   [
+    3835,
+    4257
+   ],
+   [
+    4257,
+    4738
+   ]
+  ],
+  "bounds_t": [
+   [
+    23.494999999995343,
+    27.461999999999534
+   ],
+   [
+    27.471999999994296,
+    30.739999999990687
+   ],
+   [
+    30.75,
+    34.34799999999814
+   ],
+   [
+    34.3579999999929,
+    38.31599999999162
+   ],
+   [
+    38.32600000000093,
+    42.53299999999581
+   ],
+   [
+    42.54299999999057,
+    47.33999999999651
+   ]
+  ],
+  "impacts_idx": [
+   2748,
+   3076,
+   3437,
+   3834,
+   4256,
+   4737
+  ],
+  "rep_rom_cm": [
+   53.697706,
+   53.300953,
+   53.200654,
+   53.223686,
+   54.50095,
+   52.791084
+  ],
+  "drift_tilt_deg_s": [
+   0.000825407543793307,
+   0.012090690221693047,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5634634921937431,
+   0.8261409643425459
+  ],
+  "axis_ratio": 1.3825223727669593,
+  "excursion_cm": 28.3632269077584,
+  "confident": false,
+  "warnings": [
+   "13 high-g transients at the sample rate's limit (peak 22.9 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 9.621466911853696,
+   "sync_slope": 0.9990888116531539,
+   "sync_rms_ms": 9.742073964320104,
+   "sync_drift_pct": -0.09111883468461146,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 2,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 14.896601728416522,
+   "pipeline_v_rms": 2.1572910896581554,
+   "pipeline_h_max": 21.956382309281324,
+   "pipeline_v_max": 3.910879401622061,
+   "raw_h_rms": 940.2274348726578,
+   "closed_h_rms": 14.22123752799909,
+   "null_h_rms": 1.790841895587147,
+   "beats_null": 0.12021814963146697,
+   "video_rom_cm": 55.1431370485694,
+   "video_fore_aft_cm": 6.127408145626674,
+   "video_top_residual_cm": 0.24402327304448865,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 15.308627619849865,
+     "pipeline_v_rms": 1.7801018511812234,
+     "null_h_rms": 1.2840577034359892,
+     "closed_h_rms": 15.530255584264422,
+     "video_rom_cm": 53.88770010856621,
+     "video_fore_aft_cm": 4.073483182580979
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 15.824408668258725,
+     "pipeline_v_rms": 1.8389321721630887,
+     "null_h_rms": 2.109418783316508,
+     "closed_h_rms": 15.86928051660052,
+     "video_rom_cm": 54.649678944776404,
+     "video_fore_aft_cm": 6.50795248088155
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 14.119996496336757,
+     "pipeline_v_rms": 2.587612724163883,
+     "null_h_rms": 2.058495316390806,
+     "closed_h_rms": 14.399305579685361,
+     "video_rom_cm": 54.969103730846804,
+     "video_fore_aft_cm": 6.736629846915348
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 14.48457583698318,
+     "pipeline_v_rms": 2.372358902142596,
+     "null_h_rms": 1.4251427094609164,
+     "closed_h_rms": 14.043169476312817,
+     "video_rom_cm": 55.405819888061224,
+     "video_fore_aft_cm": 5.656301756957757
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 10.362031389616295,
+     "pipeline_v_rms": 2.241098243331981,
+     "null_h_rms": 1.523188474783488,
+     "closed_h_rms": 10.241152650432324,
+     "video_rom_cm": 55.89446987832568,
+     "video_fore_aft_cm": 5.7468638103717975
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 15.39576134237578,
+     "pipeline_v_rms": 2.07348393598433,
+     "null_h_rms": 3.7543295673834547,
+     "closed_h_rms": 13.494966858352711,
+     "video_rom_cm": 55.31717036629199,
+     "video_fore_aft_cm": 12.429936380913869
+    }
+   ]
+  },
+  "runtime_s": 0.307
+ },
+ {
+  "capture": "deadlift_160x6_20260825_121430",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x6_20260825",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3968,
+  "fs": 99.99999990686774,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    934,
+    1301
+   ],
+   [
+    1301,
+    1625
+   ],
+   [
+    1625,
+    1978
+   ],
+   [
+    1978,
+    2345
+   ],
+   [
+    2345,
+    2750
+   ],
+   [
+    2750,
+    3323
+   ]
+  ],
+  "bounds_t": [
+   [
+    9.334000000002561,
+    12.99199999999837
+   ],
+   [
+    13.002000000007683,
+    16.230000000010477
+   ],
+   [
+    16.239999999990687,
+    19.75700000001234
+   ],
+   [
+    19.76699999999255,
+    23.42499999998836
+   ],
+   [
+    23.43499999999767,
+    27.472999999998137
+   ],
+   [
+    27.48300000000745,
+    33.19899999999325
+   ]
+  ],
+  "impacts_idx": [
+   1300,
+   1624,
+   1977,
+   2344,
+   2749,
+   3322
+  ],
+  "rep_rom_cm": [
+   56.004142,
+   53.46867,
+   54.590007,
+   52.886891,
+   53.104637,
+   54.954575
+  ],
+  "drift_tilt_deg_s": [
+   0.006795878416745913,
+   0.0015828420087970524,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5238114161655374,
+   0.8518342563519351
+  ],
+  "axis_ratio": 1.3244090689158197,
+  "excursion_cm": 10.767207406901559,
+  "confident": false,
+  "warnings": [
+   "17 high-g transients at the sample rate's limit (peak 18.8 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 1.539074435514583,
+   "sync_slope": 1.000171982327479,
+   "sync_rms_ms": 8.286179423291506,
+   "sync_drift_pct": 0.017198232747905884,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 1.8070717907677398,
+   "pipeline_v_rms": 2.558677215374649,
+   "pipeline_h_max": 4.720029306068955,
+   "pipeline_v_max": 4.8386204749538955,
+   "raw_h_rms": 171.41192684118707,
+   "closed_h_rms": 1.9822177741764309,
+   "null_h_rms": 2.4266723364395553,
+   "beats_null": 1.3428754457002376,
+   "video_rom_cm": 52.997492485422995,
+   "video_fore_aft_cm": 7.165233929452818,
+   "video_top_residual_cm": 0.5471080769586398,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.7032102970619318,
+     "pipeline_v_rms": 2.0003498609553296,
+     "null_h_rms": 0.84435167913569,
+     "closed_h_rms": 1.7311604567018666,
+     "video_rom_cm": 52.091693293645356,
+     "video_fore_aft_cm": 3.7832661598811104
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.9812287652588596,
+     "pipeline_v_rms": 3.117004569793968,
+     "null_h_rms": 2.5358392438804023,
+     "closed_h_rms": 2.494478869359641,
+     "video_rom_cm": 53.209821764247735,
+     "video_fore_aft_cm": 4.9978742232011095
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.9109332844735478,
+     "pipeline_v_rms": 1.7556238876622041,
+     "null_h_rms": 1.82306812713491,
+     "closed_h_rms": 1.6286965000735798,
+     "video_rom_cm": 53.68843778573776,
+     "video_fore_aft_cm": 7.433758219516444
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 6.729986238536833,
+     "pipeline_v_rms": 3.644877589013694,
+     "null_h_rms": 3.9559390859480077,
+     "closed_h_rms": 4.843011588316455,
+     "video_rom_cm": 52.78516320659825,
+     "video_fore_aft_cm": 7.432258330324004
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 1.2576189204965667,
+     "pipeline_v_rms": 1.4120164376874527,
+     "null_h_rms": 2.317505428998708,
+     "closed_h_rms": 2.233275091650995,
+     "video_rom_cm": 52.16585409049508,
+     "video_fore_aft_cm": 6.8982095285816305
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 1.652650485259767,
+     "pipeline_v_rms": 3.4377890667371105,
+     "null_h_rms": 2.7198141561768594,
+     "closed_h_rms": 1.6059203134821967,
+     "video_rom_cm": 53.23804674859236,
+     "video_fore_aft_cm": 11.209970749828505
+    }
+   ]
+  },
+  "runtime_s": 0.264
+ },
+ {
+  "capture": "deadlift_160x6_2_20260804_105455",
+  "lift": "deadlift",
+  "video_stem": "deadlift_160x6_2_20260804",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3003,
+  "fs": 100.0000000160071,
+  "expected_reps": 6,
+  "n_reps": 6,
+  "bounds_idx": [
+   [
+    758,
+    1048
+   ],
+   [
+    1048,
+    1310
+   ],
+   [
+    1310,
+    1598
+   ],
+   [
+    1598,
+    1888
+   ],
+   [
+    1888,
+    2190
+   ],
+   [
+    2190,
+    2574
+   ]
+  ],
+  "bounds_t": [
+   [
+    7.575400000001537,
+    10.463700000000244
+   ],
+   [
+    10.47360000000117,
+    13.082099999999627
+   ],
+   [
+    13.092100000001665,
+    15.960300000002462
+   ],
+   [
+    15.970300000000861,
+    18.85859999999957
+   ],
+   [
+    18.868600000001607,
+    21.876800000001822
+   ],
+   [
+    21.88680000000022,
+    25.714500000001863
+   ]
+  ],
+  "impacts_idx": [
+   1047,
+   1309,
+   1597,
+   1887,
+   2189,
+   2573
+  ],
+  "rep_rom_cm": [
+   56.400548,
+   57.624784,
+   58.240936,
+   57.239611,
+   56.721596,
+   56.289329
+  ],
+  "drift_tilt_deg_s": [
+   0.018317129572473483,
+   -0.033574994897418324,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.5918335354962311,
+   0.8060602125536473
+  ],
+  "axis_ratio": 1.4581171014020984,
+  "excursion_cm": 7.010974217027117,
+  "confident": false,
+  "warnings": [
+   "16 high-g transients at the sample rate's limit (peak 16.9 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 6,
+   "n_compared": 6,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": -0.4049863498168236,
+   "sync_slope": 1.0003830341424302,
+   "sync_rms_ms": 16.002421955788,
+   "sync_drift_pct": 0.03830341424302386,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 1.73984259407771,
+   "pipeline_v_rms": 3.523080158186646,
+   "pipeline_h_max": 3.8224088048090743,
+   "pipeline_v_max": 5.1698359226369135,
+   "raw_h_rms": 243.20535103443555,
+   "closed_h_rms": 1.369403617793881,
+   "null_h_rms": 1.6134292056663644,
+   "beats_null": 0.927342054481453,
+   "video_rom_cm": 57.349917473997195,
+   "video_fore_aft_cm": 4.520852853633219,
+   "video_top_residual_cm": 0.11341744091398161,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.0071781614101605,
+     "pipeline_v_rms": 1.6280471860306855,
+     "null_h_rms": 0.9230842043039591,
+     "closed_h_rms": 1.3839132173228428,
+     "video_rom_cm": 57.99052994463535,
+     "video_fore_aft_cm": 3.3744905838129364
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.49064860444636,
+     "pipeline_v_rms": 3.502892851218619,
+     "null_h_rms": 1.4096904281665519,
+     "closed_h_rms": 1.5526790766815264,
+     "video_rom_cm": 57.95811171892037,
+     "video_fore_aft_cm": 3.926614297307079
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.2163614612169933,
+     "pipeline_v_rms": 4.444215136789643,
+     "null_h_rms": 1.977159412743339,
+     "closed_h_rms": 1.0851983993823764,
+     "video_rom_cm": 57.75777137112853,
+     "video_fore_aft_cm": 5.1150914099593585
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.9785945640499594,
+     "pipeline_v_rms": 3.6669964579634,
+     "null_h_rms": 1.1554449600291894,
+     "closed_h_rms": 1.1365338413059003,
+     "video_rom_cm": 56.94206357686586,
+     "video_fore_aft_cm": 3.333073178403878
+    },
+    {
+     "rep": 4,
+     "covered": 1,
+     "pipeline_h_rms": 1.501090624105461,
+     "pipeline_v_rms": 3.5432674651546736,
+     "null_h_rms": 1.8171679831661767,
+     "closed_h_rms": 1.3548940182649196,
+     "video_rom_cm": 56.825036002853004,
+     "video_fore_aft_cm": 5.2467570311336615
+    },
+    {
+     "rep": 5,
+     "covered": 1,
+     "pipeline_h_rms": 3.7085019324209685,
+     "pipeline_v_rms": 2.6026186449461033,
+     "null_h_rms": 2.165179082290805,
+     "closed_h_rms": 3.0582736094585155,
+     "video_rom_cm": 56.14923745176677,
+     "video_fore_aft_cm": 6.137591098140564
+    }
+   ]
+  },
+  "runtime_s": 0.215
+ },
+ {
+  "capture": "deadlift_170x4_3_20260808_122936",
+  "lift": "deadlift",
+  "video_stem": "deadlift_170x4_3_20260808",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 3390,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    895,
+    1330
+   ],
+   [
+    1330,
+    1764
+   ],
+   [
+    1764,
+    2114
+   ],
+   [
+    2114,
+    2695
+   ]
+  ],
+  "bounds_t": [
+   [
+    8.944299999988289,
+    13.281499999997322
+   ],
+   [
+    13.291499999992084,
+    17.618799999996554
+   ],
+   [
+    17.628700000001118,
+    21.116499999989173
+   ],
+   [
+    21.126499999998487,
+    26.92280000000028
+   ]
+  ],
+  "impacts_idx": [
+   1329,
+   1763,
+   2113,
+   2694
+  ],
+  "rep_rom_cm": [
+   56.569647,
+   61.349484,
+   51.687266,
+   68.072846
+  ],
+  "drift_tilt_deg_s": [
+   0.012323759631552182,
+   0.008251744305708525,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.530826404713876,
+   0.847480576803115
+  ],
+  "axis_ratio": 6.8214933147717725,
+  "excursion_cm": 28.46171258488782,
+  "confident": false,
+  "warnings": [
+   "9 high-g transients at the sample rate's limit (peak 20.1 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5",
+   "rep 2: vertical ROM 61.3 cm exceeds the 61 cm deadlift bound",
+   "rep 4: vertical ROM 68.1 cm exceeds the 61 cm deadlift bound"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 3.5486411131797735,
+   "sync_slope": 0.7715447702711162,
+   "sync_rms_ms": 216.47734213449075,
+   "sync_drift_pct": -22.845522972888375,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 2,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 7.787298089952468,
+   "pipeline_v_rms": 12.706626109983205,
+   "pipeline_h_max": 13.19843012053136,
+   "pipeline_v_max": 31.510645676473665,
+   "raw_h_rms": 386.06092782356626,
+   "closed_h_rms": 6.83459395526077,
+   "null_h_rms": 1.4930360108377116,
+   "beats_null": 0.1917270911671014,
+   "video_rom_cm": 54.29899076148068,
+   "video_fore_aft_cm": 5.019627872972178,
+   "video_top_residual_cm": 0.2805351159273548,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 5.050876568789761,
+     "pipeline_v_rms": 7.712085482494141,
+     "null_h_rms": 1.1400673423477825,
+     "closed_h_rms": 5.4091963290482825,
+     "video_rom_cm": 55.20266436361337,
+     "video_fore_aft_cm": 3.7502761233679376
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 10.901118637168207,
+     "pipeline_v_rms": 22.673881292697214,
+     "null_h_rms": 1.2800734979569544,
+     "closed_h_rms": 10.70493747673667,
+     "video_rom_cm": 53.26211777511074,
+     "video_fore_aft_cm": 4.0829683377838535
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 7.294246389821131,
+     "pipeline_v_rms": 6.040438088591443,
+     "null_h_rms": 1.7059985237184687,
+     "closed_h_rms": 7.141642745028956,
+     "video_rom_cm": 54.159887622816974,
+     "video_fore_aft_cm": 5.956287408160503
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 8.280349790083806,
+     "pipeline_v_rms": 17.701166737472267,
+     "null_h_rms": 2.727232869096727,
+     "closed_h_rms": 6.527545165492585,
+     "video_rom_cm": 54.43809390014438,
+     "video_fore_aft_cm": 10.728861342874097
+    }
+   ]
+  },
+  "runtime_s": 0.208
+ },
+ {
+  "capture": "deadlift_180x3_20260825_120706",
+  "lift": "deadlift",
+  "video_stem": "deadlift_180x3_20260825",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 2820,
+  "fs": 99.99999990686774,
+  "expected_reps": 3,
+  "n_reps": 3,
+  "bounds_idx": [
+   [
+    832,
+    1340
+   ],
+   [
+    1340,
+    1788
+   ],
+   [
+    1788,
+    2356
+   ]
+  ],
+  "bounds_t": [
+   [
+    8.315000000002328,
+    13.38200000001234
+   ],
+   [
+    13.392000000021653,
+    17.85899999999674
+   ],
+   [
+    17.869000000006054,
+    23.535000000003492
+   ]
+  ],
+  "impacts_idx": [
+   1339,
+   1787,
+   2355
+  ],
+  "rep_rom_cm": [
+   57.614042,
+   54.282888,
+   54.128908
+  ],
+  "drift_tilt_deg_s": [
+   0.011010434476160295,
+   0.008262048206360444,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.517673810711648,
+   0.8555780652303336
+  ],
+  "axis_ratio": 1.8455929743106483,
+  "excursion_cm": 16.325546378285868,
+  "confident": false,
+  "warnings": [
+   "10 high-g transients at the sample rate's limit (peak 18.4 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 3,
+   "n_compared": 2,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": -0.5428685696877578,
+   "sync_slope": 1.0046116129153393,
+   "sync_rms_ms": 1.0700503985891565,
+   "sync_drift_pct": 0.46116129153392915,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 3.889292841095508,
+   "pipeline_v_rms": 2.382439835325339,
+   "pipeline_h_max": 10.455215258155684,
+   "pipeline_v_max": 5.884300314473634,
+   "raw_h_rms": 136.28214474392655,
+   "closed_h_rms": 3.529778819555225,
+   "null_h_rms": 2.822409344505206,
+   "beats_null": 0.7256870232765014,
+   "video_rom_cm": 54.55937142894979,
+   "video_fore_aft_cm": 15.912876000465264,
+   "video_top_residual_cm": 0.4546699945548039,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.726025250478555,
+     "pipeline_v_rms": 2.91707503500136,
+     "null_h_rms": 2.754768043608431,
+     "closed_h_rms": 2.701830537420679,
+     "video_rom_cm": 55.26582565401542,
+     "video_fore_aft_cm": 22.16157542270943
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 5.052560431712461,
+     "pipeline_v_rms": 1.8478046356493176,
+     "null_h_rms": 2.8900506454019808,
+     "closed_h_rms": 4.357727101689771,
+     "video_rom_cm": 53.85291720388415,
+     "video_fore_aft_cm": 9.664176578221099
+    },
+    {
+     "rep": 2,
+     "covered": 0,
+     "pipeline_h_rms": null,
+     "pipeline_v_rms": null,
+     "null_h_rms": null,
+     "closed_h_rms": null,
+     "video_rom_cm": null,
+     "video_fore_aft_cm": null
+    }
+   ]
+  },
+  "runtime_s": 0.166
+ },
+ {
+  "capture": "deadlift_185x3_20260804_103456",
+  "lift": "deadlift",
+  "video_stem": "deadlift_185x3_20260804",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 6519,
+  "fs": 100.0000000160071,
+  "expected_reps": 3,
+  "n_reps": 3,
+  "bounds_idx": [
+   [
+    1185,
+    1642
+   ],
+   [
+    1642,
+    2052
+   ],
+   [
+    2052,
+    2555
+   ]
+  ],
+  "bounds_t": [
+   [
+    11.843100000001868,
+    16.400499999999738
+   ],
+   [
+    16.410500000001775,
+    20.498100000000704
+   ],
+   [
+    20.508099999999104,
+    25.52520000000004
+   ]
+  ],
+  "impacts_idx": [
+   1641,
+   2051,
+   2554
+  ],
+  "rep_rom_cm": [
+   56.455509,
+   54.778481,
+   53.902626
+  ],
+  "drift_tilt_deg_s": [
+   0.003551506376057931,
+   -0.006907046940865377,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.6844852002088293,
+   0.7290267558156415
+  ],
+  "axis_ratio": 11.450493824071488,
+  "excursion_cm": 16.55907064502607,
+  "confident": true,
+  "warnings": [
+   "6 high-g transients at the sample rate's limit (peak 18.1 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 3,
+   "n_compared": 3,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 0.3670069749255799,
+   "sync_slope": 1.0012043335270002,
+   "sync_rms_ms": 16.381415328105806,
+   "sync_drift_pct": 0.12043335270002231,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 1.9969770589399798,
+   "pipeline_v_rms": 1.9832237111606275,
+   "pipeline_h_max": 4.722603293351832,
+   "pipeline_v_max": 3.0249060037026148,
+   "raw_h_rms": 247.05918269108835,
+   "closed_h_rms": 2.0404752393682393,
+   "null_h_rms": 1.6483261648227818,
+   "beats_null": 0.8254106663086724,
+   "video_rom_cm": 56.92056704033844,
+   "video_fore_aft_cm": 6.063621842373819,
+   "video_top_residual_cm": 0.07841195123268117,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.9969770589399798,
+     "pipeline_v_rms": 2.0270899864285563,
+     "null_h_rms": 1.6483261648227818,
+     "closed_h_rms": 2.073127551343252,
+     "video_rom_cm": 57.88026635148008,
+     "video_fore_aft_cm": 6.063621842373819
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 3.502877315229369,
+     "pipeline_v_rms": 1.9832237111606275,
+     "null_h_rms": 2.98540671785526,
+     "closed_h_rms": 2.0404752393682393,
+     "video_rom_cm": 56.467398810960766,
+     "video_fore_aft_cm": 6.440577408740802
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.0142144450778117,
+     "pipeline_v_rms": 1.304559335176369,
+     "null_h_rms": 1.3005294620713648,
+     "closed_h_rms": 1.5317547915094396,
+     "video_rom_cm": 56.92056704033844,
+     "video_fore_aft_cm": 4.8538355993182725
+    }
+   ]
+  },
+  "runtime_s": 0.349
+ },
+ {
+  "capture": "deadlift_190x3_20260818_122535",
+  "lift": "deadlift",
+  "video_stem": "deadlift_190x3_20260818",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3071,
+  "fs": 100.0000000523869,
+  "expected_reps": 3,
+  "n_reps": 3,
+  "bounds_idx": [
+   [
+    1040,
+    1509
+   ],
+   [
+    1509,
+    1963
+   ],
+   [
+    1963,
+    2447
+   ]
+  ],
+  "bounds_t": [
+   [
+    10.392999999996391,
+    15.070000000006985
+   ],
+   [
+    15.080000000001746,
+    19.60700000000361
+   ],
+   [
+    19.61699999999837,
+    24.444000000003143
+   ]
+  ],
+  "impacts_idx": [
+   1508,
+   1962,
+   2446
+  ],
+  "rep_rom_cm": [
+   52.410174,
+   57.035386,
+   52.887413
+  ],
+  "drift_tilt_deg_s": [
+   -0.01916377719698664,
+   0.029408483307433005,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.6982327213538857,
+   0.715870845076643
+  ],
+  "axis_ratio": 3.55651385562009,
+  "excursion_cm": 12.306906293128279,
+  "confident": false,
+  "warnings": [
+   "3 high-g transients at the sample rate's limit (peak 12.6 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 3,
+   "n_compared": 3,
+   "sync_method": "floor impacts matched to video landings",
+   "sync_offset": 0.47507830276112833,
+   "sync_slope": 0.9992179613285105,
+   "sync_rms_ms": 0.05530789933184428,
+   "sync_drift_pct": -0.07820386714895156,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 7.144628006209285,
+   "pipeline_v_rms": 3.1709668617734255,
+   "pipeline_h_max": 10.97178444487071,
+   "pipeline_v_max": 4.997640300394825,
+   "raw_h_rms": 263.7094962732222,
+   "closed_h_rms": 5.2619187089625115,
+   "null_h_rms": 3.096557004591621,
+   "beats_null": 0.4334105291276819,
+   "video_rom_cm": 54.4960410777436,
+   "video_fore_aft_cm": 8.730736805239465,
+   "video_top_residual_cm": 0.229618272402913,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 7.144628006209285,
+     "pipeline_v_rms": 3.1709668617734255,
+     "null_h_rms": 3.9912117835517797,
+     "closed_h_rms": 5.2619187089625115,
+     "video_rom_cm": 54.6386367023004,
+     "video_fore_aft_cm": 8.730736805239465
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 7.621414010536857,
+     "pipeline_v_rms": 2.5498939993949548,
+     "null_h_rms": 3.096557004591621,
+     "closed_h_rms": 8.711956594836092,
+     "video_rom_cm": 54.4960410777436,
+     "video_fore_aft_cm": 10.188388965729366
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 4.655145490846327,
+     "pipeline_v_rms": 3.4339563880873696,
+     "null_h_rms": 1.700835341885566,
+     "closed_h_rms": 4.169865358524155,
+     "video_rom_cm": 52.73863124759048,
+     "video_fore_aft_cm": 4.8892960727737895
+    }
+   ]
+  },
+  "runtime_s": 0.186
+ },
+ {
+  "capture": "deadlift_200x1_20260808_120837",
+  "lift": "deadlift",
+  "video_stem": "deadlift_200x1_20260808",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 2646,
+  "fs": 100.0000000523869,
+  "expected_reps": 1,
+  "n_reps": 1,
+  "bounds_idx": [
+   [
+    1552,
+    1944
+   ]
+  ],
+  "bounds_t": [
+   [
+    15.509899999990012,
+    19.417299999986426
+   ]
+  ],
+  "impacts_idx": [
+   1938
+  ],
+  "rep_rom_cm": [
+   54.971367
+  ],
+  "drift_tilt_deg_s": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_tilt_fitted": false,
+  "quad_axes": null,
+  "axis": [
+   0.6116615198163462,
+   0.7911195770400059
+  ],
+  "axis_ratio": 3.152149941944801,
+  "excursion_cm": 10.421976880107293,
+  "confident": false,
+  "warnings": [
+   "3 high-g transients at the sample rate's limit (peak 23.8 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5"
+  ],
+  "notes": [
+   "dispersion needs >=2 reps"
+  ],
+  "blocked": [
+   "A3 vs_truth: cannot sync: 1 video landings against 1 IMU impacts, need >=2 of each"
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.024,
+  "shortset_vs_truth": {
+   "n_reps": 1,
+   "n_compared": 1,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.3550000000051874,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.3394340902842385,
+   "pipeline_v_rms": 3.7125474782210186,
+   "pipeline_h_max": 4.018051591601174,
+   "pipeline_v_max": 5.49072346531832,
+   "raw_h_rms": 318.07297413532245,
+   "closed_h_rms": 1.8872790973432036,
+   "null_h_rms": 3.047459912824053,
+   "beats_null": 1.3026483308421783,
+   "video_rom_cm": 50.897118934078314,
+   "video_fore_aft_cm": 9.204389248692433,
+   "video_top_residual_cm": 0.1564987068211089,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.3394340902842385,
+     "pipeline_v_rms": 3.7125474782210186,
+     "null_h_rms": 3.047459912824053,
+     "closed_h_rms": 1.8872790973432036,
+     "video_rom_cm": 50.897118934078314,
+     "video_fore_aft_cm": 9.204389248692433
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "deadlift_210x1_20260815_132206",
+  "lift": "deadlift",
+  "video_stem": "deadlift_210x1_20260815",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 3175,
+  "fs": 100.0000000523869,
+  "expected_reps": 1,
+  "n_reps": 2,
+  "bounds_idx": [
+   [
+    1191,
+    1571
+   ],
+   [
+    1571,
+    2254
+   ]
+  ],
+  "bounds_t": [
+   [
+    11.902100000006612,
+    15.689700000002631
+   ],
+   [
+    15.699700000011944,
+    22.515200000008917
+   ]
+  ],
+  "impacts_idx": [
+   2475
+  ],
+  "rep_rom_cm": [
+   27.060395,
+   66.309207
+  ],
+  "drift_tilt_deg_s": [
+   0.06017114990851207,
+   -0.0667416781380662,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.8519290230813816,
+   0.5236572730628335
+  ],
+  "axis_ratio": 13.552068576156111,
+  "excursion_cm": 32.106381958142975,
+  "confident": false,
+  "warnings": [
+   "2 high-g transients at the sample rate's limit (peak 14.5 g). Their impulse is captured (median 1.04 against video) but a hard landing can over-read it by 60%. See B5",
+   "rep 1: vertical ROM 27.1 cm is below the 40 cm sanity floor for deadlift \u2014 probably not a whole rep",
+   "rep 2: vertical ROM 66.3 cm exceeds the 61 cm deadlift bound"
+  ],
+  "notes": [
+   "found 2 reps, filename says 1"
+  ],
+  "blocked": [
+   "A3 vs_truth: cannot sync: 1 video landings against 1 IMU impacts, need >=2 of each"
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.224,
+  "shortset_vs_truth": {
+   "n_reps": 2,
+   "n_compared": 2,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.5550000000061992,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 20.648317113785787,
+   "pipeline_v_rms": 37.74250519998778,
+   "pipeline_h_max": 30.414228958445406,
+   "pipeline_v_max": 46.60835865439226,
+   "raw_h_rms": 213.12277567694773,
+   "closed_h_rms": 21.4922704172821,
+   "null_h_rms": 0.6297055314134616,
+   "beats_null": 0.030496699946216954,
+   "video_rom_cm": 25.124973606861406,
+   "video_fore_aft_cm": 1.8034789001401073,
+   "video_top_residual_cm": 0.16290534870135104,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 21.947639311194177,
+     "pipeline_v_rms": 16.954450149995434,
+     "null_h_rms": 0.03955337527552796,
+     "closed_h_rms": 21.943592827183924,
+     "video_rom_cm": 0.15091084196590362,
+     "video_fore_aft_cm": 0.16085809514078828
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 19.3489949163774,
+     "pipeline_v_rms": 58.530560249980134,
+     "null_h_rms": 1.2198576875513953,
+     "closed_h_rms": 21.040948007380273,
+     "video_rom_cm": 50.09903637175691,
+     "video_fore_aft_cm": 3.446099705139426
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "squat_135x4_1_20260817_110945",
+  "lift": "squat",
+  "video_stem": "squat_135x4_1_20260817",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6709,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2719,
+    3062
+   ],
+   [
+    3226,
+    3551
+   ],
+   [
+    3723,
+    4036
+   ],
+   [
+    4241,
+    4572
+   ]
+  ],
+  "bounds_t": [
+   [
+    27.173099999999977,
+    30.59100000000035
+   ],
+   [
+    32.23999999999069,
+    35.47799999998824
+   ],
+   [
+    37.20689999999013,
+    40.32499999999709
+   ],
+   [
+    42.38369999999122,
+    45.681700000001
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   66.043249,
+   67.463943,
+   66.715739,
+   67.928428
+  ],
+  "drift_tilt_deg_s": [
+   -0.0036192808590932465,
+   -0.004473931714410669,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.3800943027101127,
+   0.9249477396303606
+  ],
+  "axis_ratio": 3.4368187795416274,
+  "excursion_cm": 4.506833624772627,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 1.0300000000019978,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 2,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 5.519181271032146,
+   "pipeline_v_rms": 2.026965214442262,
+   "pipeline_h_max": 7.822393388931069,
+   "pipeline_v_max": 4.128129401823494,
+   "raw_h_rms": 304.5920987767804,
+   "closed_h_rms": 5.463873127094756,
+   "null_h_rms": 4.418600303751569,
+   "beats_null": 0.8005898133737586,
+   "video_rom_cm": 74.05690928202101,
+   "video_fore_aft_cm": 7.705199309637348,
+   "video_top_residual_cm": 0.14013018165056523,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 5.14553185407977,
+     "pipeline_v_rms": 1.3571063174316567,
+     "null_h_rms": 3.7269313316232457,
+     "closed_h_rms": 4.400764461340289,
+     "video_rom_cm": 70.25281315337362,
+     "video_fore_aft_cm": 5.447626618100523
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 5.658564691231189,
+     "pipeline_v_rms": 2.0049858868294224,
+     "null_h_rms": 4.271827223091208,
+     "closed_h_rms": 5.8517863605539,
+     "video_rom_cm": 74.2936828752874,
+     "video_fore_aft_cm": 7.465880876350262
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 5.379797850833102,
+     "pipeline_v_rms": 2.162203390547391,
+     "null_h_rms": 4.565373384411932,
+     "closed_h_rms": 5.075959893635611,
+     "video_rom_cm": 73.84153926288668,
+     "video_fore_aft_cm": 7.944517742924434
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 7.370578323802753,
+     "pipeline_v_rms": 2.048944542055102,
+     "null_h_rms": 5.804204601996794,
+     "closed_h_rms": 6.469123063374129,
+     "video_rom_cm": 74.27227930115534,
+     "video_fore_aft_cm": 8.625949192618574
+    }
+   ]
+  },
+  "runtime_s": 0.883
+ },
+ {
+  "capture": "squat_140x4_1_20260813_111843",
+  "lift": "squat",
+  "video_stem": "squat_140x4_1_20260813",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6194,
+  "fs": 100.0000000160071,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2614,
+    2920
+   ],
+   [
+    3066,
+    3369
+   ],
+   [
+    3603,
+    3919
+   ],
+   [
+    4260,
+    4598
+   ]
+  ],
+  "bounds_t": [
+   [
+    26.1234000000004,
+    29.171399999999267
+   ],
+   [
+    30.64050000000134,
+    33.65859999999884
+   ],
+   [
+    36.0070999999989,
+    39.15509999999995
+   ],
+   [
+    42.57289999999921,
+    45.94080000000031
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   69.005213,
+   70.411705,
+   70.075145,
+   68.534587
+  ],
+  "drift_tilt_deg_s": [
+   -0.0070703576827275665,
+   -0.002932214510561285,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.024300709202898542,
+   0.9997046941633494
+  ],
+  "axis_ratio": 7.32301354915224,
+  "excursion_cm": 6.254308626149344,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.3699999999982211,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 3.2514348040796577,
+   "pipeline_v_rms": 1.3385316328265762,
+   "pipeline_h_max": 4.526977610671397,
+   "pipeline_v_max": 3.4221040389950446,
+   "raw_h_rms": 141.97989111897897,
+   "closed_h_rms": 3.3422267388783986,
+   "null_h_rms": 5.5453797579425,
+   "beats_null": 1.7055177458839315,
+   "video_rom_cm": 72.45821680357332,
+   "video_fore_aft_cm": 10.479966711432919,
+   "video_top_residual_cm": 0.18496012928020567,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.2264348157050353,
+     "pipeline_v_rms": 1.7996920502087257,
+     "null_h_rms": 4.574628999743884,
+     "closed_h_rms": 2.2465416272929573,
+     "video_rom_cm": 72.60244315283279,
+     "video_fore_aft_cm": 10.584722426473045
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 3.8460154944599534,
+     "pipeline_v_rms": 0.7695848284099472,
+     "null_h_rms": 5.603724243491888,
+     "closed_h_rms": 3.0099125074965785,
+     "video_rom_cm": 70.72459107162206,
+     "video_fore_aft_cm": 8.566501132694333
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 4.343469106601236,
+     "pipeline_v_rms": 1.1239860220015236,
+     "null_h_rms": 7.354987415512474,
+     "closed_h_rms": 3.674540970260219,
+     "video_rom_cm": 72.31399045431384,
+     "video_fore_aft_cm": 10.375210996392795
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.6568541136993624,
+     "pipeline_v_rms": 1.5530772436516285,
+     "null_h_rms": 5.487035272393112,
+     "closed_h_rms": 3.7162068888610644,
+     "video_rom_cm": 73.94666869048486,
+     "video_fore_aft_cm": 11.002424255369245
+    }
+   ]
+  },
+  "runtime_s": 0.881
+ },
+ {
+  "capture": "squat_140x4_2_20260813_112425",
+  "lift": "squat",
+  "video_stem": "squat_140x4_2_20260813",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 5566,
+  "fs": 100.0000000160071,
+  "expected_reps": 4,
+  "n_reps": 2,
+  "bounds_idx": [
+   [
+    3208,
+    3531
+   ],
+   [
+    4482,
+    4813
+   ]
+  ],
+  "bounds_t": [
+   [
+    32.05939999999828,
+    35.27730000000156
+   ],
+   [
+    44.79119999999966,
+    48.089100000001054
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   68.6042,
+   69.613421
+  ],
+  "drift_tilt_deg_s": [
+   0.0011810899370557667,
+   -0.0031329586494509465,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.18191519900294437,
+   0.9833142226021748
+  ],
+  "axis_ratio": 10.829365327131828,
+  "excursion_cm": 5.172962999278015,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "found 2 reps, filename says 4",
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 2,
+   "n_compared": 2,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.18959999999927035,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.850446732054702,
+   "pipeline_v_rms": 2.4519332925795956,
+   "pipeline_h_max": 5.2036589367735955,
+   "pipeline_v_max": 4.421152307583745,
+   "raw_h_rms": 35.96956857703714,
+   "closed_h_rms": 3.3502547499572994,
+   "null_h_rms": 5.2463531663058145,
+   "beats_null": 1.8405371717029277,
+   "video_rom_cm": 72.62674426143121,
+   "video_fore_aft_cm": 10.633960706885297,
+   "video_top_residual_cm": 0.2011392019942839,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 3.3920982695649236,
+     "pipeline_v_rms": 1.4825497770736793,
+     "null_h_rms": 6.230443734835931,
+     "closed_h_rms": 3.452196872561744,
+     "video_rom_cm": 72.39306389365689,
+     "video_fore_aft_cm": 9.35876727413544
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.30879519454448,
+     "pipeline_v_rms": 3.4213168080855114,
+     "null_h_rms": 4.262262597775698,
+     "closed_h_rms": 3.2483126273528553,
+     "video_rom_cm": 72.86042462920554,
+     "video_fore_aft_cm": 11.909154139635154
+    }
+   ]
+  },
+  "runtime_s": 1.532,
+  "shortset_vs_truth": {
+   "n_reps": 2,
+   "n_compared": 2,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.18999999997164707,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.8510618058735178,
+   "pipeline_v_rms": 2.4648254416745994,
+   "pipeline_h_max": 5.205672882298391,
+   "pipeline_v_max": 4.4278595565911765,
+   "raw_h_rms": 35.972082276190605,
+   "closed_h_rms": 3.350413079653917,
+   "null_h_rms": 5.245785849600283,
+   "beats_null": 1.8399411190572426,
+   "video_rom_cm": 72.62639916695471,
+   "video_fore_aft_cm": 10.636113673247166,
+   "video_top_residual_cm": 0.2011392019942839,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 3.3918820979358166,
+     "pipeline_v_rms": 1.4952275746941925,
+     "null_h_rms": 6.230149032388809,
+     "closed_h_rms": 3.4530149815969198,
+     "video_rom_cm": 72.38997091204867,
+     "video_fore_aft_cm": 9.360620029942233
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.3102415138112185,
+     "pipeline_v_rms": 3.4344233086550067,
+     "null_h_rms": 4.261422666811758,
+     "closed_h_rms": 3.247811177710914,
+     "video_rom_cm": 72.86282742186077,
+     "video_fore_aft_cm": 11.9116073165521
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "squat_145x4_2_20260817_l_111625",
+  "lift": "squat",
+  "video_stem": "squat_145x4_2_20260817_l",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 5228,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2465,
+    2773
+   ],
+   [
+    2951,
+    3248
+   ],
+   [
+    3463,
+    3776
+   ],
+   [
+    4036,
+    4354
+   ]
+  ],
+  "bounds_t": [
+   [
+    24.63430000000517,
+    27.70230000000447
+   ],
+   [
+    29.491200000004028,
+    32.4493000000075
+   ],
+   [
+    34.60800000000745,
+    37.72600000000966
+   ],
+   [
+    40.33440000000701,
+    43.50239999999758
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   68.417459,
+   69.791275,
+   68.624734,
+   68.662606
+  ],
+  "drift_tilt_deg_s": [
+   -0.00377773204642547,
+   -0.003982034837269681,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.4664042135395241,
+   0.8845717096949112
+  ],
+  "axis_ratio": 7.12160834040784,
+  "excursion_cm": 5.911808748884893,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.13999999999818513,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 4.465841011169825,
+   "pipeline_v_rms": 2.2581769949032893,
+   "pipeline_h_max": 5.793521213835232,
+   "pipeline_v_max": 5.460637317865769,
+   "raw_h_rms": 165.62505780367556,
+   "closed_h_rms": 2.239859681637056,
+   "null_h_rms": 4.33913642285709,
+   "beats_null": 0.9716280566200575,
+   "video_rom_cm": 76.51333689773216,
+   "video_fore_aft_cm": 6.546965493350357,
+   "video_top_residual_cm": 0.11537489297236732,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 5.752967126703567,
+     "pipeline_v_rms": 2.2163381648579206,
+     "null_h_rms": 5.988565801088674,
+     "closed_h_rms": 2.965513469413113,
+     "video_rom_cm": 73.54152840330836,
+     "video_fore_aft_cm": 8.03715153869875
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 3.4535061096516615,
+     "pipeline_v_rms": 2.255056915086036,
+     "null_h_rms": 3.5400232087697714,
+     "closed_h_rms": 2.2909357154367123,
+     "video_rom_cm": 77.80088552600148,
+     "video_fore_aft_cm": 5.319140565844967
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 4.520466217217171,
+     "pipeline_v_rms": 2.2612970747205425,
+     "null_h_rms": 3.4682776301631817,
+     "closed_h_rms": 2.1887836478373996,
+     "video_rom_cm": 77.20354302834814,
+     "video_fore_aft_cm": 5.274245242222014
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 4.411215805122478,
+     "pipeline_v_rms": 3.508868422811328,
+     "null_h_rms": 5.1382496369444075,
+     "closed_h_rms": 1.8211782403030963,
+     "video_rom_cm": 75.8231307671162,
+     "video_fore_aft_cm": 7.774790420855747
+    }
+   ]
+  },
+  "runtime_s": 0.773
+ },
+ {
+  "capture": "squat_155x4_3_20260817_112506",
+  "lift": "squat",
+  "video_stem": "squat_155x4_3_20260817",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6125,
+  "fs": 100.0000000523869,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2737,
+    3084
+   ],
+   [
+    3270,
+    3614
+   ],
+   [
+    3877,
+    4245
+   ],
+   [
+    4747,
+    5141
+   ]
+  ],
+  "bounds_t": [
+   [
+    27.35229999999865,
+    30.81010000000242
+   ],
+   [
+    32.678899999998976,
+    36.10670000000391
+   ],
+   [
+    38.745000000009895,
+    42.41260000001057
+   ],
+   [
+    47.439400000002934,
+    51.36690000000817
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   66.506396,
+   67.042926,
+   67.424713,
+   66.196774
+  ],
+  "drift_tilt_deg_s": [
+   -0.0035281394918244163,
+   0.00014682180309450027,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.50848598669738,
+   0.8610702650378723
+  ],
+  "axis_ratio": 3.727030647942223,
+  "excursion_cm": 6.605151600194496,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.07999999999817575,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 3.9136238114647743,
+   "pipeline_v_rms": 2.0316166917490044,
+   "pipeline_h_max": 7.0363923176698915,
+   "pipeline_v_max": 3.5112500502384956,
+   "raw_h_rms": 217.3797740612722,
+   "closed_h_rms": 4.158589187159689,
+   "null_h_rms": 4.833838207793397,
+   "beats_null": 1.2351310296183549,
+   "video_rom_cm": 68.62512652327992,
+   "video_fore_aft_cm": 8.290822532143059,
+   "video_top_residual_cm": 0.20181049251098432,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.3933282119153914,
+     "pipeline_v_rms": 2.186411800129167,
+     "null_h_rms": 2.6886642415797395,
+     "closed_h_rms": 2.988967875753423,
+     "video_rom_cm": 67.24662590869387,
+     "video_fore_aft_cm": 6.346499136004333
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.3637367690874473,
+     "pipeline_v_rms": 1.0674937094208299,
+     "null_h_rms": 3.634636853503323,
+     "closed_h_rms": 2.7041135148325344,
+     "video_rom_cm": 66.96087295358701,
+     "video_fore_aft_cm": 7.395915211838186
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 5.433919411014157,
+     "pipeline_v_rms": 2.0891038244635127,
+     "null_h_rms": 6.572684591643642,
+     "closed_h_rms": 5.4622239175028575,
+     "video_rom_cm": 70.30868640210224,
+     "video_fore_aft_cm": 9.960675034061182
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 5.575663764898624,
+     "pipeline_v_rms": 1.974129559034496,
+     "null_h_rms": 6.033039562083471,
+     "closed_h_rms": 5.328210498565954,
+     "video_rom_cm": 70.00362713786596,
+     "video_fore_aft_cm": 9.185729852447931
+    }
+   ]
+  },
+  "runtime_s": 0.883
+ },
+ {
+  "capture": "squat_170x1_20260806_112218",
+  "lift": "squat",
+  "video_stem": "squat_170x1_20260806",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 4471,
+  "fs": 99.99999997962732,
+  "expected_reps": 1,
+  "n_reps": 1,
+  "bounds_idx": [
+   [
+    3206,
+    3529
+   ]
+  ],
+  "bounds_t": [
+   [
+    32.03929999999673,
+    35.257299999997485
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   64.949176
+  ],
+  "drift_tilt_deg_s": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_tilt_fitted": false,
+  "quad_axes": null,
+  "axis": [
+   -0.570636127072898,
+   0.8212030263456433
+  ],
+  "axis_ratio": 12.615351461074914,
+  "excursion_cm": 4.237527281947034,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis",
+   "dispersion needs >=2 reps"
+  ],
+  "blocked": [
+   "A3 vs_truth: bench sync: needs the rep cadence to tell a whole-rep ambiguity from a real one, and this capture has fewer than two reps. A bench single therefore cannot be synced by this route."
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.035,
+  "shortset_vs_truth": {
+   "n_reps": 1,
+   "n_compared": 1,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.06999999997718476,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 2.3751432641193135,
+   "pipeline_v_rms": 4.578448117502059,
+   "pipeline_h_max": 4.3276027580964325,
+   "pipeline_v_max": 9.252627103547152,
+   "raw_h_rms": 194.43543905038783,
+   "closed_h_rms": 4.127338598614466,
+   "null_h_rms": 4.590370913442665,
+   "beats_null": 1.9326711709513413,
+   "video_rom_cm": 70.58241422330619,
+   "video_fore_aft_cm": 11.245881345733183,
+   "video_top_residual_cm": 0.10711701210526356,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.3751432641193135,
+     "pipeline_v_rms": 4.578448117502059,
+     "null_h_rms": 4.590370913442665,
+     "closed_h_rms": 4.127338598614466,
+     "video_rom_cm": 70.58241422330619,
+     "video_fore_aft_cm": 11.245881345733183
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "squat_170x1_20260813_105900",
+  "lift": "squat",
+  "video_stem": "squat_170x1_20260813",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4248,
+  "fs": 100.0000000160071,
+  "expected_reps": 1,
+  "n_reps": 1,
+  "bounds_idx": [
+   [
+    2979,
+    3306
+   ]
+  ],
+  "bounds_t": [
+   [
+    29.771199999999226,
+    33.029099999999744
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   66.186323
+  ],
+  "drift_tilt_deg_s": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_tilt_fitted": false,
+  "quad_axes": null,
+  "axis": [
+   -0.3111552325235488,
+   0.950359101220805
+  ],
+  "axis_ratio": 13.038399094530023,
+  "excursion_cm": 4.95735164077368,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis",
+   "dispersion needs >=2 reps"
+  ],
+  "blocked": [
+   "A3 vs_truth: bench sync: needs the rep cadence to tell a whole-rep ambiguity from a real one, and this capture has fewer than two reps. A bench single therefore cannot be synced by this route."
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.038,
+  "shortset_vs_truth": {
+   "n_reps": 1,
+   "n_compared": 1,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -1.3799999999789918,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.224095028428651,
+   "pipeline_v_rms": 3.0122863216647815,
+   "pipeline_h_max": 3.376749043003391,
+   "pipeline_v_max": 6.190089486006356,
+   "raw_h_rms": 61.42433608602755,
+   "closed_h_rms": 2.021711570678718,
+   "null_h_rms": 5.04832492769229,
+   "beats_null": 2.2698332864216644,
+   "video_rom_cm": 70.14159478666141,
+   "video_fore_aft_cm": 7.5515111453508315,
+   "video_top_residual_cm": 0.14856946572499952,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.224095028428651,
+     "pipeline_v_rms": 3.0122863216647815,
+     "null_h_rms": 5.04832492769229,
+     "closed_h_rms": 2.021711570678718,
+     "video_rom_cm": 70.14159478666141,
+     "video_fore_aft_cm": 7.5515111453508315
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "squat_170x1_20260820_125503",
+  "lift": "squat",
+  "video_stem": "squat_170x1_20260820",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4652,
+  "fs": 99.99999990686774,
+  "expected_reps": 1,
+  "n_reps": 2,
+  "bounds_idx": [
+   [
+    0,
+    556
+   ],
+   [
+    556,
+    987
+   ]
+  ],
+  "bounds_t": [
+   [
+    0.0,
+    5.5460000000020955
+   ],
+   [
+    5.556000000011409,
+    9.853999999992084
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   43.760064,
+   49.302392
+  ],
+  "drift_tilt_deg_s": [
+   -0.06803026771908681,
+   0.07329312842326609,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.7010518568704184,
+   -0.7131102958018055
+  ],
+  "axis_ratio": 1.4365470605919302,
+  "excursion_cm": 53.01639827374019,
+  "confident": false,
+  "warnings": [
+   "rep 1: vertical ROM 43.8 cm is below the 45 cm sanity floor for squat \u2014 probably not a whole rep"
+  ],
+  "notes": [
+   "found 2 reps, filename says 1",
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 2,
+   "n_compared": 1,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 0.1250000000018563,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 15.842069042593574,
+   "pipeline_v_rms": 39.844265857269384,
+   "pipeline_h_max": 27.918837450097538,
+   "pipeline_v_max": 49.26365998912763,
+   "raw_h_rms": 72.1549782454278,
+   "closed_h_rms": 15.868237918844624,
+   "null_h_rms": 0.05274786015450412,
+   "beats_null": 0.003329606758604843,
+   "video_rom_cm": 0.08170737092728642,
+   "video_fore_aft_cm": 0.12128443028417428,
+   "video_top_residual_cm": 0.10235054369511654,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 0,
+     "pipeline_h_rms": null,
+     "pipeline_v_rms": null,
+     "null_h_rms": null,
+     "closed_h_rms": null,
+     "video_rom_cm": null,
+     "video_fore_aft_cm": null
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 15.842069042593574,
+     "pipeline_v_rms": 39.844265857269384,
+     "null_h_rms": 0.05274786015450412,
+     "closed_h_rms": 15.868237918844624,
+     "video_rom_cm": 0.08170737092728642,
+     "video_fore_aft_cm": 0.12128443028417428
+    }
+   ]
+  },
+  "runtime_s": 0.787,
+  "shortset_vs_truth": null,
+  "shortset_blocked": [
+   "A3 vs_truth: short sync refused: the offset +0.125 s puts the video's largest bar movement at phase +3.42 of the IMU's rep window, outside the permitted -0.25..+1.25. Each record holds exactly one movement, so they must be the same one; a clock that separates them is wrong by about a rep, and every per-rep number measured through it would pair the wrong things"
+  ]
+ },
+ {
+  "capture": "squat_180x1_20260820_130353",
+  "lift": "squat",
+  "video_stem": "squat_180x1_20260820",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 4963,
+  "fs": 99.99999990686774,
+  "expected_reps": 1,
+  "n_reps": 1,
+  "bounds_idx": [
+   [
+    3370,
+    3810
+   ]
+  ],
+  "bounds_t": [
+   [
+    33.68000000002212,
+    38.06700000001001
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   70.848218
+  ],
+  "drift_tilt_deg_s": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drift_tilt_fitted": false,
+  "quad_axes": null,
+  "axis": [
+   -0.05684027631904683,
+   0.9983832846096605
+  ],
+  "axis_ratio": 9.330726470362572,
+  "excursion_cm": 7.010064579249861,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis",
+   "dispersion needs >=2 reps"
+  ],
+  "blocked": [
+   "A3 vs_truth: bench sync: needs the rep cadence to tell a whole-rep ambiguity from a real one, and this capture has fewer than two reps. A bench single therefore cannot be synced by this route."
+  ],
+  "vs_truth": null,
+  "runtime_s": 0.037,
+  "shortset_vs_truth": {
+   "n_reps": 1,
+   "n_compared": 1,
+   "sync_method": "short set: vertical cross-correlation bounded by overlap",
+   "sync_offset": -0.07999999997467455,
+   "sync_slope": 1.0,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 1.6525335606722142,
+   "pipeline_v_rms": 6.297024008629576,
+   "pipeline_h_max": 2.7738517741019457,
+   "pipeline_v_max": 9.899698920294215,
+   "raw_h_rms": 102.10423337003304,
+   "closed_h_rms": 2.062082477628528,
+   "null_h_rms": 3.0130595480846103,
+   "beats_null": 1.8232970390380236,
+   "video_rom_cm": 70.95975447780145,
+   "video_fore_aft_cm": 8.072657086293377,
+   "video_top_residual_cm": 0.08505532061867888,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.6525335606722142,
+     "pipeline_v_rms": 6.297024008629576,
+     "null_h_rms": 3.0130595480846103,
+     "closed_h_rms": 2.062082477628528,
+     "video_rom_cm": 70.95975447780145,
+     "video_fore_aft_cm": 8.072657086293377
+    }
+   ]
+  },
+  "shortset_blocked": []
+ },
+ {
+  "capture": "squat_pause_140x4_1_20260820_131114",
+  "lift": "squat",
+  "video_stem": "squat_pause_140x4_1_20260820",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6134,
+  "fs": 99.99999990686774,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2816,
+    3222
+   ],
+   [
+    3412,
+    3791
+   ],
+   [
+    3984,
+    4376
+   ],
+   [
+    4704,
+    5114
+   ]
+  ],
+  "bounds_t": [
+   [
+    28.14299999998184,
+    32.19000000000233
+   ],
+   [
+    34.09899999998743,
+    37.87699999997858
+   ],
+   [
+    39.81500000000233,
+    43.72299999999814
+   ],
+   [
+    47.0109999999986,
+    51.09799999999814
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   65.866976,
+   67.817286,
+   65.340565,
+   64.967992
+  ],
+  "drift_tilt_deg_s": [
+   -0.005457547420201818,
+   0.0004030953549234651,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.009123556574622667,
+   0.9999583794915815
+  ],
+  "axis_ratio": 17.21159096148035,
+  "excursion_cm": 7.075219376970487,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 0.43000000000190397,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 0,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 1,
+   "pipeline_h_rms": 2.028410888164248,
+   "pipeline_v_rms": 2.4818317018837677,
+   "pipeline_h_max": 3.4346633621032945,
+   "pipeline_v_max": 4.592513824500486,
+   "raw_h_rms": 170.8123359135148,
+   "closed_h_rms": 1.710284145146243,
+   "null_h_rms": 4.735378598042002,
+   "beats_null": 2.3345263159810847,
+   "video_rom_cm": 72.03853178487253,
+   "video_fore_aft_cm": 8.412162775135132,
+   "video_top_residual_cm": 0.07085941058462253,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.1818868133464746,
+     "pipeline_v_rms": 2.7006378477257362,
+     "null_h_rms": 5.116180054986587,
+     "closed_h_rms": 2.641226380993566,
+     "video_rom_cm": 72.44522984464557,
+     "video_fore_aft_cm": 8.719346612353405
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.5054882918900363,
+     "pipeline_v_rms": 2.844162498746878,
+     "null_h_rms": 4.354577141097416,
+     "closed_h_rms": 1.9288497251728765,
+     "video_rom_cm": 73.5234095550363,
+     "video_fore_aft_cm": 8.174453497698494
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.8749349629820211,
+     "pipeline_v_rms": 2.263025556041799,
+     "null_h_rms": 5.326171140483421,
+     "closed_h_rms": 1.4917185651196094,
+     "video_rom_cm": 71.6318337250995,
+     "video_fore_aft_cm": 8.350321328700707
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.2254548895129274,
+     "pipeline_v_rms": 2.204054753560587,
+     "null_h_rms": 3.128911304661001,
+     "closed_h_rms": 1.1239260813184748,
+     "video_rom_cm": 71.40819235612318,
+     "video_fore_aft_cm": 8.474004221569556
+    }
+   ]
+  },
+  "runtime_s": 0.941
+ },
+ {
+  "capture": "squat_pause_140x4_2_20260806_113440",
+  "lift": "squat",
+  "video_stem": "squat_pause_140x4_2_20260806",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 5559,
+  "fs": 99.99999997962732,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2618,
+    2950
+   ],
+   [
+    3101,
+    3438
+   ],
+   [
+    3634,
+    3992
+   ],
+   [
+    4340,
+    4715
+   ]
+  ],
+  "bounds_t": [
+   [
+    26.162499999998545,
+    29.470299999993586
+   ],
+   [
+    30.98929999999382,
+    34.346999999994296
+   ],
+   [
+    36.3156999999992,
+    39.88329999999405
+   ],
+   [
+    43.370999999999185,
+    47.10849999999482
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   65.865958,
+   66.141233,
+   66.675405,
+   66.111138
+  ],
+  "drift_tilt_deg_s": [
+   -0.006403852870806228,
+   -0.00025886729115337737,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.19788938145552465,
+   0.9802243583522854
+  ],
+  "axis_ratio": 5.15169848575193,
+  "excursion_cm": 4.561959012195723,
+  "confident": false,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.2849999999982078,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 1.8314486166977653,
+   "pipeline_v_rms": 1.8010145346820967,
+   "pipeline_h_max": 3.5805067542590425,
+   "pipeline_v_max": 3.7195629493187887,
+   "raw_h_rms": 224.3060810446135,
+   "closed_h_rms": 2.5898576931869925,
+   "null_h_rms": 3.586510316991305,
+   "beats_null": 1.9582915317919447,
+   "video_rom_cm": 69.93706576668768,
+   "video_fore_aft_cm": 7.477251181322693,
+   "video_top_residual_cm": 0.09359662169197519,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.7657750744478502,
+     "pipeline_v_rms": 1.7685204509018928,
+     "null_h_rms": 2.57657172007144,
+     "closed_h_rms": 1.8978611743760723,
+     "video_rom_cm": 68.88475358120407,
+     "video_fore_aft_cm": 5.148744627743766
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 5.069809001084678,
+     "pipeline_v_rms": 1.4819164840725954,
+     "null_h_rms": 5.988861734258617,
+     "closed_h_rms": 4.870383541095709,
+     "video_rom_cm": 69.08783697109125,
+     "video_fore_aft_cm": 8.57602946152873
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.6387934602619048,
+     "pipeline_v_rms": 1.8335086184623004,
+     "null_h_rms": 3.6945302599278538,
+     "closed_h_rms": 2.4425507106063296,
+     "video_rom_cm": 70.78629456228411,
+     "video_fore_aft_cm": 7.92993745722374
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.8971221589476803,
+     "pipeline_v_rms": 2.5282298009147235,
+     "null_h_rms": 3.478490374054756,
+     "closed_h_rms": 2.737164675767656,
+     "video_rom_cm": 71.08513005502076,
+     "video_fore_aft_cm": 7.024564905421646
+    }
+   ]
+  },
+  "runtime_s": 0.819
+ },
+ {
+  "capture": "squat_pause_140x4_3_20260806_113817",
+  "lift": "squat",
+  "video_stem": "squat_pause_140x4_3_20260806",
+  "video_on_disk": false,
+  "scored_by_run_py_truth": false,
+  "n_samples": 5737,
+  "fs": 99.99999997962732,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2522,
+    2880
+   ],
+   [
+    3070,
+    3426
+   ],
+   [
+    3648,
+    4010
+   ],
+   [
+    4482,
+    4859
+   ]
+  ],
+  "bounds_t": [
+   [
+    25.203199999996286,
+    28.770799999998417
+   ],
+   [
+    30.67949999999837,
+    34.227200000001176
+   ],
+   [
+    36.455699999998615,
+    40.06330000000162
+   ],
+   [
+    44.79009999999835,
+    48.54769999999553
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   69.784589,
+   71.152556,
+   70.536447,
+   70.074763
+  ],
+  "drift_tilt_deg_s": [
+   -0.00640816273351272,
+   -0.0005333944251551288,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.18773428512099608,
+   0.982219852268375
+  ],
+  "axis_ratio": 7.798960199875486,
+  "excursion_cm": 8.448305611773328,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.7399999999982789,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 1.6880413054937642,
+   "pipeline_v_rms": 4.3986308555136375,
+   "pipeline_h_max": 2.855539544141127,
+   "pipeline_v_max": 6.330252051332977,
+   "raw_h_rms": 398.0789230096983,
+   "closed_h_rms": 1.8014077559707276,
+   "null_h_rms": 4.081095197167729,
+   "beats_null": 2.4176512647443653,
+   "video_rom_cm": 70.55965747623527,
+   "video_fore_aft_cm": 9.058210094232884,
+   "video_top_residual_cm": 0.2538768236078236,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.8301807075413044,
+     "pipeline_v_rms": 5.12739320522236,
+     "null_h_rms": 4.287879581413183,
+     "closed_h_rms": 2.06589385213729,
+     "video_rom_cm": 68.05689943710405,
+     "video_fore_aft_cm": 8.669873356087058
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 2.4356890285179693,
+     "pipeline_v_rms": 4.030822319829088,
+     "null_h_rms": 3.7923977525614023,
+     "closed_h_rms": 1.5820936833130552,
+     "video_rom_cm": 72.35668123198617,
+     "video_fore_aft_cm": 9.446546832378708
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 1.0846235329086826,
+     "pipeline_v_rms": 1.8369269160406683,
+     "null_h_rms": 5.492659464789363,
+     "closed_h_rms": 2.0207218286283997,
+     "video_rom_cm": 71.20110383485137,
+     "video_fore_aft_cm": 11.829498909495193
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 1.5459019034462242,
+     "pipeline_v_rms": 4.766439391198186,
+     "null_h_rms": 3.8743108129222743,
+     "closed_h_rms": 1.013248654471813,
+     "video_rom_cm": 69.91821111761918,
+     "video_fore_aft_cm": 7.606745254807715
+    }
+   ]
+  },
+  "runtime_s": 0.866
+ },
+ {
+  "capture": "squat_pause_145x4_1_20260806_112833",
+  "lift": "squat",
+  "video_stem": "squat_pause_145x4_1_20260806",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6011,
+  "fs": 99.99999997962732,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2948,
+    3277
+   ],
+   [
+    3529,
+    3885
+   ],
+   [
+    4177,
+    4517
+   ],
+   [
+    4798,
+    5170
+   ]
+  ],
+  "bounds_t": [
+   [
+    29.46070000000327,
+    32.738499999999476
+   ],
+   [
+    35.26690000000235,
+    38.81459999999788
+   ],
+   [
+    41.742599999997765,
+    45.13040000000183
+   ],
+   [
+    47.94860000000335,
+    51.656199999997625
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   68.287261,
+   69.760423,
+   68.666498,
+   69.52293
+  ],
+  "drift_tilt_deg_s": [
+   -0.004272586415487395,
+   -0.0013947566450283387,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   -0.2847590808975055,
+   0.958599116339259
+  ],
+  "axis_ratio": 16.241508845615282,
+  "excursion_cm": 8.77062236718783,
+  "confident": true,
+  "warnings": [],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.10999999999818044,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 2.3961066161152154,
+   "pipeline_v_rms": 3.9334156512751255,
+   "pipeline_h_max": 4.477113704362566,
+   "pipeline_v_max": 5.695135713796191,
+   "raw_h_rms": 433.2891739253297,
+   "closed_h_rms": 2.394474560401333,
+   "null_h_rms": 4.389159125299407,
+   "beats_null": 1.8317879078417254,
+   "video_rom_cm": 66.92959371941002,
+   "video_fore_aft_cm": 7.982113414502761,
+   "video_top_residual_cm": 0.19173994497659974,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 2.0695139630121377,
+     "pipeline_v_rms": 3.346830574602149,
+     "null_h_rms": 4.3425919995468725,
+     "closed_h_rms": 1.7240052818157818,
+     "video_rom_cm": 66.45203859098682,
+     "video_fore_aft_cm": 6.46179221636504
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 3.1195781254115174,
+     "pipeline_v_rms": 4.520000727948101,
+     "null_h_rms": 3.8242702009536904,
+     "closed_h_rms": 2.649469097154279,
+     "video_rom_cm": 66.56503744497319,
+     "video_fore_aft_cm": 6.6105106129160385
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 2.5183207640240823,
+     "pipeline_v_rms": 1.5845631539191534,
+     "null_h_rms": 6.265530934123402,
+     "closed_h_rms": 2.5773132511899157,
+     "video_rom_cm": 68.78972539897971,
+     "video_fore_aft_cm": 9.353716216089483
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.273892468206349,
+     "pipeline_v_rms": 6.413965647322422,
+     "null_h_rms": 4.435726251051941,
+     "closed_h_rms": 2.21163586961275,
+     "video_rom_cm": 67.29414999384686,
+     "video_fore_aft_cm": 10.548486835731689
+    }
+   ]
+  },
+  "runtime_s": 0.83
+ },
+ {
+  "capture": "squat_ssb_110x4_1_20260824_131332",
+  "lift": "squat",
+  "video_stem": "squat_ssb_110x4_1_20260824",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 5985,
+  "fs": 99.99999990686774,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2467,
+    2840
+   ],
+   [
+    3052,
+    3412
+   ],
+   [
+    3660,
+    4013
+   ],
+   [
+    4297,
+    4682
+   ]
+  ],
+  "bounds_t": [
+   [
+    24.654000000009546,
+    28.372000000003027
+   ],
+   [
+    30.5,
+    34.087999999988824
+   ],
+   [
+    36.57600000000093,
+    40.094000000011874
+   ],
+   [
+    42.94200000001001,
+    46.779999999998836
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   78.762332,
+   78.200949,
+   78.682036,
+   78.959769
+  ],
+  "drift_tilt_deg_s": [
+   -0.0008666605923795014,
+   0.004756017796755522,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.9893885180965528,
+   -0.1452940475680521
+  ],
+  "axis_ratio": 2.457987562842843,
+  "excursion_cm": 6.1309203643664585,
+  "confident": false,
+  "warnings": [
+   "rep 1: vertical ROM 78.8 cm exceeds the 76 cm squat bound",
+   "rep 2: vertical ROM 78.2 cm exceeds the 76 cm squat bound",
+   "rep 3: vertical ROM 78.7 cm exceeds the 76 cm squat bound",
+   "rep 4: vertical ROM 79.0 cm exceeds the 76 cm squat bound"
+  ],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": 1.2700000000020353,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 1,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 4.206697262173497,
+   "pipeline_v_rms": 6.643976166305217,
+   "pipeline_h_max": 7.317863406492693,
+   "pipeline_v_max": 9.961148392964503,
+   "raw_h_rms": 85.33466408539347,
+   "closed_h_rms": 3.960705489018646,
+   "null_h_rms": 5.247984534379935,
+   "beats_null": 1.2475308317452893,
+   "video_rom_cm": 74.86571526153818,
+   "video_fore_aft_cm": 7.379047349549374,
+   "video_top_residual_cm": 0.16434916032410904,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 3.9020732716611906,
+     "pipeline_v_rms": 7.744218177270386,
+     "null_h_rms": 5.110673940116349,
+     "closed_h_rms": 3.818325527460524,
+     "video_rom_cm": 72.02528138698496,
+     "video_fore_aft_cm": 7.720421747838416
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 4.511321252685804,
+     "pipeline_v_rms": 6.788258682082448,
+     "null_h_rms": 6.1972199416349945,
+     "closed_h_rms": 4.103085450576768,
+     "video_rom_cm": 74.87810676171122,
+     "video_fore_aft_cm": 8.841483656453649
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 5.1410091961126625,
+     "pipeline_v_rms": 6.419296065842096,
+     "null_h_rms": 5.385295128643522,
+     "closed_h_rms": 4.8832525853894175,
+     "video_rom_cm": 74.85332376136515,
+     "video_fore_aft_cm": 7.0376729512603315
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 2.9716251732001866,
+     "pipeline_v_rms": 6.499693650527985,
+     "null_h_rms": 4.623382229878568,
+     "closed_h_rms": 2.8378632170853497,
+     "video_rom_cm": 76.18067803537737,
+     "video_fore_aft_cm": 6.7983501348741235
+    }
+   ]
+  },
+  "runtime_s": 0.88
+ },
+ {
+  "capture": "squat_ssb_120x4_2_20260824_132140",
+  "lift": "squat",
+  "video_stem": "squat_ssb_120x4_2_20260824",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 5886,
+  "fs": 99.99999990686774,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2374,
+    2733
+   ],
+   [
+    2941,
+    3289
+   ],
+   [
+    3518,
+    3874
+   ],
+   [
+    4236,
+    4623
+   ]
+  ],
+  "bounds_t": [
+   [
+    23.72500000000582,
+    27.30299999998533
+   ],
+   [
+    29.39100000000326,
+    32.85899999999674
+   ],
+   [
+    35.15799999999581,
+    38.704999999987194
+   ],
+   [
+    42.33299999998417,
+    46.19099999999162
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   80.888068,
+   77.743723,
+   79.118006,
+   78.501022
+  ],
+  "drift_tilt_deg_s": [
+   -0.0022783257504774015,
+   0.0021409984895862898,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.966101811793809,
+   -0.2581613628115558
+  ],
+  "axis_ratio": 4.958192884577953,
+  "excursion_cm": 7.589454944411781,
+  "confident": true,
+  "warnings": [
+   "rep 1: vertical ROM 80.9 cm exceeds the 76 cm squat bound",
+   "rep 2: vertical ROM 77.7 cm exceeds the 76 cm squat bound",
+   "rep 3: vertical ROM 79.1 cm exceeds the 76 cm squat bound",
+   "rep 4: vertical ROM 78.5 cm exceeds the 76 cm squat bound"
+  ],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.004999999998164029,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 4.59634504092604,
+   "pipeline_v_rms": 8.593359944644059,
+   "pipeline_h_max": 7.2720136792977375,
+   "pipeline_v_max": 12.526159320839234,
+   "raw_h_rms": 31.073007364944132,
+   "closed_h_rms": 4.754964641604781,
+   "null_h_rms": 5.6558297699122715,
+   "beats_null": 1.2305059171042507,
+   "video_rom_cm": 73.05421599587999,
+   "video_fore_aft_cm": 8.906074616307427,
+   "video_top_residual_cm": 0.3779520554298744,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 4.309288125777824,
+     "pipeline_v_rms": 11.713982696318414,
+     "null_h_rms": 5.664297050419974,
+     "closed_h_rms": 4.828881339207722,
+     "video_rom_cm": 71.43776324246852,
+     "video_fore_aft_cm": 8.83977861969189
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 6.390969445536615,
+     "pipeline_v_rms": 8.742101592410005,
+     "null_h_rms": 7.359140028979712,
+     "closed_h_rms": 4.681047944001841,
+     "video_rom_cm": 74.20046594722555,
+     "video_fore_aft_cm": 10.34601716512696
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 4.883401956074255,
+     "pipeline_v_rms": 8.444618296878112,
+     "null_h_rms": 5.647362489404568,
+     "closed_h_rms": 5.287130560752047,
+     "video_rom_cm": 75.40508747957577,
+     "video_fore_aft_cm": 8.972370612922964
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 3.9654456086006364,
+     "pipeline_v_rms": 8.231632808519729,
+     "null_h_rms": 5.307314842699875,
+     "closed_h_rms": 4.5385521058967715,
+     "video_rom_cm": 71.9079660445344,
+     "video_fore_aft_cm": 8.7642673045232
+    }
+   ]
+  },
+  "runtime_s": 0.882
+ },
+ {
+  "capture": "squat_ssb_130x4_3_20260824_132910",
+  "lift": "squat",
+  "video_stem": "squat_ssb_130x4_3_20260824",
+  "video_on_disk": true,
+  "scored_by_run_py_truth": true,
+  "n_samples": 6415,
+  "fs": 99.99999990686774,
+  "expected_reps": 4,
+  "n_reps": 4,
+  "bounds_idx": [
+   [
+    2410,
+    2791
+   ],
+   [
+    3011,
+    3390
+   ],
+   [
+    3771,
+    4188
+   ],
+   [
+    4792,
+    5239
+   ]
+  ],
+  "bounds_t": [
+   [
+    24.08499999999185,
+    27.88200000001234
+   ],
+   [
+    30.0910000000149,
+    33.868000000016764
+   ],
+   [
+    37.686000000016065,
+    41.84299999999348
+   ],
+   [
+    47.888999999995576,
+    52.34600000001956
+   ]
+  ],
+  "impacts_idx": [],
+  "rep_rom_cm": [
+   76.354982,
+   77.919288,
+   77.312181,
+   76.706492
+  ],
+  "drift_tilt_deg_s": [
+   -0.000683013289932585,
+   -0.0005833657478950799,
+   0.0
+  ],
+  "drift_tilt_fitted": true,
+  "quad_axes": null,
+  "axis": [
+   0.987260289419536,
+   -0.15911354730271607
+  ],
+  "axis_ratio": 3.117483017864719,
+  "excursion_cm": 9.925094626991173,
+  "confident": false,
+  "warnings": [
+   "rep 1: vertical ROM 76.4 cm exceeds the 76 cm squat bound",
+   "rep 2: vertical ROM 77.9 cm exceeds the 76 cm squat bound",
+   "rep 3: vertical ROM 77.3 cm exceeds the 76 cm squat bound",
+   "rep 4: vertical ROM 76.7 cm exceeds the 76 cm squat bound"
+  ],
+  "notes": [
+   "step 8's fore-aft sign is UNRESOLVED on squat: the per-lift constant agrees with the video on 5 of 10 sets, so this path may be mirrored. No fixed wrist convention fixes it \u2014 see project.anatomical_axis"
+  ],
+  "blocked": [],
+  "vs_truth": {
+   "n_reps": 4,
+   "n_compared": 4,
+   "sync_method": "vertical cross-correlation, whole-rep ambiguity permitted",
+   "sync_offset": -0.4999999999982414,
+   "sync_slope": null,
+   "sync_rms_ms": null,
+   "sync_drift_pct": null,
+   "axis_flipped": 1,
+   "reps_disagreeing_on_sign": 0,
+   "sign_agrees_with_geometry": 0,
+   "pipeline_h_rms": 1.917937516286615,
+   "pipeline_v_rms": 8.293054549857342,
+   "pipeline_h_max": 4.123472587061401,
+   "pipeline_v_max": 12.131625047413106,
+   "raw_h_rms": 44.82800828704061,
+   "closed_h_rms": 2.3531611191632775,
+   "null_h_rms": 4.358355240035554,
+   "beats_null": 2.2724177419887566,
+   "video_rom_cm": 71.74013753256156,
+   "video_fore_aft_cm": 7.653879906608901,
+   "video_top_residual_cm": 0.29591588174051403,
+   "per_rep": [
+    {
+     "rep": 0,
+     "covered": 1,
+     "pipeline_h_rms": 1.2677638721890692,
+     "pipeline_v_rms": 7.436868354640628,
+     "null_h_rms": 2.773614622896118,
+     "closed_h_rms": 1.8657840950188458,
+     "video_rom_cm": 71.68610434971646,
+     "video_fore_aft_cm": 6.8134748404700645
+    },
+    {
+     "rep": 1,
+     "covered": 1,
+     "pipeline_h_rms": 1.050144850862061,
+     "pipeline_v_rms": 8.320869526704511,
+     "null_h_rms": 3.3869463289612254,
+     "closed_h_rms": 1.3985735384290703,
+     "video_rom_cm": 71.79417071540666,
+     "video_fore_aft_cm": 5.807678653490548
+    },
+    {
+     "rep": 2,
+     "covered": 1,
+     "pipeline_h_rms": 2.5681111603841607,
+     "pipeline_v_rms": 9.148326409262268,
+     "null_h_rms": 5.329764151109881,
+     "closed_h_rms": 2.8405381433077097,
+     "video_rom_cm": 72.94451218404465,
+     "video_fore_aft_cm": 8.93773846157866
+    },
+    {
+     "rep": 3,
+     "covered": 1,
+     "pipeline_h_rms": 3.5868844698631963,
+     "pipeline_v_rms": 8.265239573010172,
+     "null_h_rms": 5.337899619274977,
+     "closed_h_rms": 4.048003830224899,
+     "video_rom_cm": 70.38344164894652,
+     "video_fore_aft_cm": 8.494284972747737
+    }
+   ]
+  },
+  "runtime_s": 0.925
+ }
+]

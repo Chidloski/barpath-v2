@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+xcuserdata/
+
+# Videos are too big for GitHub (about 600 MB).
+data/video/
+
+# Regenerate with python -m figures.steps.
+figures/out/
+
+# Editor settings are personal.
+.vscode/
