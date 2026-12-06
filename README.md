@@ -99,9 +99,8 @@ aren't in the repo, but the tracks made from them are, so everything else runs w
 
 ## Running
 
-Needs Python 3.10 or later, the packages in `requirements.txt`, and ffmpeg for video tracking. matplotlib is only
-for the figures. On Python 3.10.0 itself pytest crashes with an internal error (a dataclass bug in that release),
-so use a newer Python to run the tests.
+Needs Python 3.11 or later, the packages in `requirements.txt`, and ffmpeg for video tracking. matplotlib is only
+for the figures.
 
 ```
 pip install -r requirements.txt
